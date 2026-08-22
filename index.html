@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Snap &amp; Story — Photo &amp; Video Shoots, Event Decor, Gift Boxes &amp; Bouquets</title>
+<meta name="description" content="Snap & Story: birthday shoots, personal portraits, Instagram reels, car & bike delivery shoots, decor for birthdays and proposals, and customised gift boxes & bouquets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #FBF7EF;
+    --bg-deep: #F3EBDB;
+    --bg-card: #FFFDF8;
+    --ink: #2B2420;
+    --ink-soft: #4A4038;
+    --gold: #A87F2E;
+    --gold-soft: #C9A15A;
+    --gold-line: #C9A15A;
+    --wine: #7B3B3E;
+    --muted: #7A6E5E;
+    --line: rgba(43,36,32,0.14);
+    --line-hi: rgba(168,127,46,0.5);
+    --shadow: 0 24px 60px rgba(43,36,32,0.12);
+    --radius: 4px;
+    --maxw: 1180px;
+  }
+
+  *,*::before,*::after{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  body{
+    margin:0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1,h2,h3,h4{
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    letter-spacing: 0.005em;
+    margin: 0 0 0.4em;
+    color: var(--ink);
+  }
+  p{ margin: 0 0 1em; color: var(--ink-soft); font-weight:300; }
+  a{ color: inherit; text-decoration: none; }
+  ul{ margin:0; padding:0; list-style:none; }
+  img{ display:block; max-width:100%; }
+  svg{ display:block; max-width:100%; }
+  .wrap{ max-width: var(--maxw); margin: 0 auto; padding: 0 28px; }
+  section{ position: relative; }
+
+  .eyebrow{
+    font-family:'Jost', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display:flex;
+    align-items:center;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .eyebrow::before{
+    content:'';
+    width: 26px; height:1px;
+    background: var(--gold);
+    display:inline-block;
+  }
+
+  ::selection{ background: var(--gold-soft); color: #fff; }
+
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible{
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+  }
+
+  /* ---------- ornamental divider (signature element) ---------- */
+  .ornament{ display:flex; align-items:center; justify-content:center; gap:14px; margin: 0 auto; }
+  .ornament .ln{ height:1px; width:60px; background: linear-gradient(90deg, transparent, var(--gold-soft)); }
+  .ornament .ln.r{ background: linear-gradient(90deg, var(--gold-soft), transparent); }
+  .ornament svg{ width:16px; height:16px; }
+
+  /* ---------- NAV ---------- */
+  header.site-nav{
+    position: fixed; top:0; left:0; right:0; z-index: 100;
+    background: rgba(251,247,239,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner{
+    max-width: var(--maxw); margin:0 auto; padding: 18px 28px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .logo{
+    font-family:'Cormorant Garamond', serif; font-size: 24px; font-weight:600;
+    color: var(--ink); display:flex; flex-direction:column; line-height:1; letter-spacing:.01em;
+  }
+  .logo .amp{ color: var(--gold); font-style: italic; font-weight:500; }
+  .logo small{
+    font-family:'Jost', sans-serif; font-size:9px; letter-spacing:.32em; font-weight:500;
+    color: var(--muted); text-transform:uppercase; margin-top:6px;
+  }
+  nav.links{ display:flex; gap: 36px; align-items:center; }
+  nav.links a{
+    font-size: 13.5px; color: var(--ink-soft); font-weight:400; letter-spacing:.02em;
+    position:relative; padding: 4px 0; transition: color .2s ease;
+  }
+  nav.links a:hover{ color: var(--gold); }
+  nav.links a::after{
+    content:''; position:absolute; left:0; right:0; bottom:-3px; height:1px;
+    background: var(--gold); transform: scaleX(0); transform-origin:left;
+    transition: transform .25s ease;
+  }
+  nav.links a:hover::after{ transform: scaleX(1); }
+
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'Jost',sans-serif; font-weight:500; font-size:13.5px; letter-spacing:.04em;
+    padding: 13px 26px; cursor:pointer; border:1px solid transparent;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
+    white-space: nowrap; border-radius: var(--radius);
+  }
+  .btn-gold{
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+  .btn-gold:hover{ background: var(--gold); border-color: var(--gold); color:#fff; }
+  .btn-ghost{
+    background: transparent; color: var(--ink); border-color: var(--ink);
+  }
+  .btn-ghost:hover{ border-color: var(--gold); color: var(--gold); }
+
+  .nav-cta{ display:flex; gap:12px; align-items:center; }
+  .burger{ display:none; background:none; border:none; cursor:pointer; padding:6px; }
+  .burger span{ display:block; width:22px; height:1px; background:var(--ink); margin:6px 0; transition:.25s; }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    min-height: 96vh;
+    display:flex; align-items:center;
+    padding: 150px 0 80px;
+    background: var(--bg);
+    position:relative; overflow:hidden;
+  }
+  .hero::before{
+    content:''; position:absolute; inset:0;
+    background: radial-gradient(ellipse 800px 500px at 85% 10%, rgba(168,127,46,0.09), transparent 60%),
+                radial-gradient(ellipse 700px 500px at 5% 95%, rgba(123,59,62,0.06), transparent 60%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns: 1.1fr 0.9fr; gap: 70px; align-items:center;
+    position:relative; z-index:2;
+  }
+  .hero h1{
+    font-size: clamp(40px, 5.2vw, 68px);
+    line-height: 1.08;
+    max-width: 13ch;
+    font-weight: 500;
+  }
+  .hero h1 em{ font-style:italic; color: var(--gold); font-weight:500; }
+  .hero .lede{ font-size: 17px; max-width: 46ch; color: var(--ink-soft); margin-bottom: 32px; }
+  .hero-ctas{ display:flex; gap:14px; flex-wrap:wrap; margin-bottom: 36px; }
+  .hero-chips{ display:flex; flex-wrap:wrap; gap:10px; }
+  .chip{
+    font-family:'Jost',monospace; font-size:11.5px; letter-spacing:.03em; font-weight:400;
+    color: var(--ink-soft); border:1px solid var(--line); padding:8px 15px; border-radius:999px;
+  }
+
+  .hero-frame{
+    position:relative; width: 100%; max-width: 380px; margin: 0 auto;
+    border: 1px solid var(--line-hi); padding: 14px; background: var(--bg-card);
+    box-shadow: var(--shadow);
+  }
+  .hero-frame img{ width:100%; height: 460px; object-fit: cover; }
+  .hero-frame .cap{
+    display:flex; justify-content:space-between; align-items:center;
+    padding-top: 14px; font-family:'Jost',sans-serif; font-size:11px; letter-spacing:.08em;
+    text-transform:uppercase; color: var(--muted);
+  }
+  .hero-frame .cap b{ color: var(--gold); font-weight:500; }
+
+  /* ---------- SECTION HEADERS ---------- */
+  .sec-head{ max-width: 640px; margin-bottom: 56px; }
+  .sec-head.center{ margin-left:auto; margin-right:auto; text-align:center; }
+  .sec-head h2{ font-size: clamp(30px,3.6vw,44px); }
+  .sec-head p{ font-size:16px; }
+
+  section.pad{ padding: 110px 0; }
+  section.pad.tight{ padding: 90px 0; }
+  section.alt{ background: var(--bg-deep); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+
+  /* ---------- SERVICES ---------- */
+  .svc-grid{
+    display:grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+    background: var(--line); border: 1px solid var(--line);
+  }
+  .svc-card{
+    background: var(--bg-card);
+    padding: 34px 28px;
+    transition: background .25s ease;
+  }
+  .svc-card:hover{ background: var(--bg-deep); }
+  .svc-num{ font-family:'Cormorant Garamond',serif; color: var(--gold); font-size:15px; letter-spacing:.06em; font-style:italic; }
+  .svc-card h3{ font-size: 22px; margin-top:12px; margin-bottom:10px; }
+  .svc-card p{ font-size: 14.5px; margin-bottom:0; }
+
+  /* ---------- DECOR ---------- */
+  .decor-grid{ display:grid; grid-template-columns: repeat(3,1fr); gap: 28px; }
+  .decor-card{
+    position:relative; border: 1px solid var(--line); background: var(--bg-card);
+  }
+  .decor-card .photo{ aspect-ratio: 4/5; overflow:hidden; }
+  .decor-card .photo img{ width:100%; height:100%; object-fit:cover; transition: transform .5s ease; }
+  .decor-card:hover .photo img{ transform: scale(1.04); }
+  .decor-card .content{ padding: 22px 24px 26px; }
+  .decor-tag{
+    font-family:'Jost',sans-serif; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase;
+    color: var(--gold); margin-bottom: 8px; display:block; font-weight:500;
+  }
+  .decor-card h3{ font-size: 24px; margin-bottom: 8px; }
+  .decor-card p{ font-size: 14px; margin-bottom:0; }
+
+  .decor-note{
+    margin-top: 40px; display:flex; gap:16px; align-items:center; justify-content:center; flex-wrap:wrap;
+    font-family:'Jost',sans-serif; font-size:12.5px; color: var(--muted); letter-spacing:.05em;
+  }
+  .decor-note .sep{ color: var(--gold); }
+
+  /* ---------- ADD-ONS: GIFT BOX & BOUQUET ---------- */
+  .addon-grid{ display:grid; grid-template-columns: repeat(2,1fr); gap: 30px; }
+  .addon-card{
+    display:grid; grid-template-columns: 1fr 1.1fr; border: 1px solid var(--line); background: var(--bg-card);
+  }
+  .addon-card .photo{ aspect-ratio: 3/4; overflow:hidden; }
+  .addon-card .photo img{ width:100%; height:100%; object-fit:cover; }
+  .addon-body{ padding: 28px 26px; display:flex; flex-direction:column; justify-content:center; }
+  .addon-price{ font-family:'Cormorant Garamond',serif; font-size:28px; color: var(--gold); margin: 6px 0 12px; }
+  .addon-price span{ font-family:'Jost',sans-serif; font-size:12px; color: var(--muted); font-weight:400; }
+  .addon-body p{ font-size:14px; }
+  .addon-body .btn{ align-self:flex-start; margin-top: 10px; }
+
+  /* ---------- PROCESS ---------- */
+  .process-list{ display:grid; grid-template-columns: repeat(4,1fr); gap: 40px 24px; }
+  .proc-item{ text-align:center; }
+  .proc-num{
+    width:56px; height:56px; border-radius:50%; margin: 0 auto 20px; background: var(--bg-card);
+    border:1px solid var(--line-hi); display:flex; align-items:center; justify-content:center;
+    font-family:'Cormorant Garamond',serif; font-size:20px; color: var(--gold); font-style:italic;
+  }
+  .proc-item h4{ font-size:18px; margin-bottom:8px; }
+  .proc-item p{ font-size: 14px; }
+
+  /* ---------- GALLERY ---------- */
+  .gal-grid{
+    display:grid; grid-template-columns: repeat(5, 1fr); gap: 14px;
+  }
+  .gal-tile{
+    position:relative; overflow:hidden; border:1px solid var(--line);
+    aspect-ratio: 3/4;
+  }
+  .gal-tile img{ width:100%; height:100%; object-fit:cover; transition: transform .5s ease; }
+  .gal-tile:hover img{ transform: scale(1.06); }
+  .gal-tile .tag{
+    position:absolute; left:0; right:0; bottom:0; padding: 14px 14px 12px;
+    background: linear-gradient(0deg, rgba(20,16,12,0.75), transparent);
+    font-family:'Jost',sans-serif; font-size:10.5px; letter-spacing:.06em; color:#fff;
+  }
+
+  /* ---------- PACKAGES ---------- */
+  .pkg-subhead{ display:flex; align-items:center; justify-content:space-between; gap: 20px; margin-bottom: 26px; flex-wrap:wrap; }
+  .pkg-subhead-title{ display:flex; align-items:center; gap:18px; }
+  .pkg-subhead-title img{ width:64px; height:64px; object-fit:cover; border:1px solid var(--line); flex-shrink:0; }
+  .pkg-subhead h3{ font-size: 26px; margin:0; }
+  .pkg-subhead span{ font-family:'Jost',sans-serif; font-size:12.5px; letter-spacing:.08em; color: var(--muted); text-transform:uppercase; }
+  .pkg-group{ margin-bottom: 64px; }
+  .pkg-group:last-child{ margin-bottom:0; }
+  .pkg-grid{ display:grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+  .pkg-card{
+    background: var(--bg-card); border:1px solid var(--line);
+    padding: 34px 28px; display:flex; flex-direction:column;
+  }
+  .pkg-card.feat{ border-color: var(--gold); position:relative; }
+  .pkg-card.feat::after{
+    content:'MOST BOOKED'; position:absolute; top:-12px; left:28px;
+    font-family:'Jost',sans-serif; font-size:9.5px; letter-spacing:.14em;
+    background: var(--gold); color:#fff; padding: 6px 13px; font-weight:600;
+  }
+  .pkg-card h4{ font-size:22px; margin-bottom:4px; }
+  .pkg-price{ font-family:'Cormorant Garamond',serif; font-size: 34px; color: var(--gold); margin: 8px 0 6px; }
+  .pkg-price span{ font-family:'Jost',sans-serif; font-size:12.5px; color: var(--muted); font-weight:400; }
+  .pkg-desc{ font-size:13.5px; margin-bottom: 22px; }
+  .pkg-list{ margin: 0 0 28px; flex-grow:1; }
+  .pkg-list li{
+    font-size: 14px; color: var(--ink); padding: 10px 0; border-top:1px solid var(--line);
+    display:flex; gap:10px; align-items:flex-start;
+  }
+  .pkg-list li:first-child{ border-top:none; }
+  .pkg-list li::before{ content:'✦'; color: var(--gold); font-size:10px; margin-top:4px; }
+  .pkg-note{
+    margin-top: 34px; font-size: 13px; color: var(--muted); font-family:'Jost',sans-serif;
+    border: 1px dashed var(--line); padding: 16px 18px;
+  }
+
+  .album-addon{
+    margin-top: 24px; display:flex; align-items:center; justify-content:space-between; gap: 24px;
+    flex-wrap:wrap; background: var(--bg-card); border:1px solid var(--line); border-left:3px solid var(--gold);
+    padding: 26px 30px;
+  }
+  .album-addon-text .eyebrow{ margin-bottom: 8px; }
+  .album-addon-text h4{ font-size: 21px; margin-bottom: 6px; }
+  .album-addon-text p{ font-size: 13.5px; margin-bottom:0; max-width: 46ch; }
+  .album-addon .btn{ flex-shrink:0; }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testi-grid{ display:grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+  .testi-card{
+    background: var(--bg-card); border:1px solid var(--line); padding: 30px;
+  }
+  .testi-quote{ font-family:'Cormorant Garamond',serif; font-style:italic; font-size:19px; color:var(--ink); line-height:1.5; }
+  .testi-who{ margin-top: 18px; font-family:'Jost',sans-serif; font-size:11.5px; color: var(--muted); letter-spacing:.06em; text-transform:uppercase; }
+
+  /* ---------- CONTACT ---------- */
+  .contact-wrap{ display:grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items:start; }
+  .contact-info h2{ font-size: clamp(30px,3.6vw,42px); margin-bottom:18px; }
+  .contact-list{ margin-top: 30px; }
+  .contact-list li{
+    display:flex; gap:14px; padding: 16px 0; border-top:1px solid var(--line); align-items:flex-start;
+  }
+  .contact-list li:first-child{ border-top:none; }
+  .contact-list .lbl{
+    font-family:'Jost',sans-serif; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase;
+    color: var(--gold); width: 110px; flex-shrink:0; padding-top:2px; font-weight:500;
+  }
+  .contact-list .val{ color: var(--ink); font-size:15px; }
+  .contact-list .val a:hover{ color: var(--gold); }
+
+  form.book-form{
+    background: var(--bg-card); border:1px solid var(--line); padding: 34px;
+  }
+  .f-row{ display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+  .field{ margin-bottom: 18px; }
+  .field label{
+    display:block; font-family:'Jost',sans-serif; font-size:11px; letter-spacing:.08em;
+    color: var(--muted); margin-bottom:8px; text-transform:uppercase;
+  }
+  .field input, .field select, .field textarea{
+    width:100%; background: var(--bg); border:1px solid var(--line); color: var(--ink);
+    padding: 13px 14px; font-family:'Jost',sans-serif; font-weight:300; font-size:14.5px;
+    transition: border-color .2s ease;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{ border-color: var(--gold); outline:none; }
+  .field textarea{ resize: vertical; min-height: 90px; }
+  form.book-form button{ width:100%; justify-content:center; margin-top:8px; }
+  .form-hint{ font-size:12px; color: var(--muted); margin-top:16px; text-align:center; }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    border-top: 1px solid var(--line); padding: 50px 0 32px; background: var(--bg-deep);
+  }
+  .foot-inner{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:18px; }
+  .foot-links{ display:flex; gap: 24px; }
+  .foot-links a{ font-size: 13.5px; color: var(--ink-soft); }
+  .foot-links a:hover{ color: var(--gold); }
+  .foot-copy{ font-size:12px; color: var(--muted); font-family:'Jost',sans-serif; letter-spacing:.03em; }
+
+  /* ---------- REVEAL ---------- */
+  .reveal{ opacity:0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+
+  /* ---------- WHATSAPP FAB ---------- */
+  .wa-fab{
+    position: fixed; right: 24px; bottom: 24px; z-index: 90;
+    width: 56px; height:56px; border-radius:50%;
+    background: var(--ink);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow: 0 14px 30px rgba(43,36,32,0.3);
+    transition: transform .2s ease, background .2s ease;
+  }
+  .wa-fab:hover{ transform: scale(1.08); background: var(--gold); }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 980px){
+    nav.links{ display:none; }
+    .burger{ display:block; }
+    .hero-grid{ grid-template-columns: 1fr; }
+    .hero-frame{ margin-top: 40px; }
+    .svc-grid{ grid-template-columns: repeat(1,1fr); }
+    .decor-grid{ grid-template-columns: 1fr; }
+    .addon-grid{ grid-template-columns: 1fr; }
+    .addon-card{ grid-template-columns: 1fr; }
+    .addon-card .photo{ aspect-ratio: 16/10; }
+    .process-list{ grid-template-columns: repeat(2,1fr); }
+    .pkg-grid{ grid-template-columns: 1fr; }
+    .testi-grid{ grid-template-columns: 1fr; }
+    .contact-wrap{ grid-template-columns: 1fr; gap:44px; }
+    .gal-grid{ grid-template-columns: repeat(2,1fr); }
+  }
+  @media (max-width: 560px){
+    .hero{ padding-top: 128px; }
+    .f-row{ grid-template-columns: 1fr; }
+    section.pad{ padding: 78px 0; }
+    .foot-inner{ flex-direction:column; align-items:flex-start; }
+    .pkg-subhead{ flex-direction:column; align-items:flex-start; gap:10px; }
+    .album-addon{ flex-direction:column; align-items:flex-start; }
+    .album-addon .btn{ width:100%; justify-content:center; }
+  }
+
+  /* mobile nav drawer */
+  .mobile-drawer{
+    position: fixed; inset:0; background: var(--bg); z-index: 99;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap: 32px;
+    transform: translateY(-100%); transition: transform .35s ease;
+  }
+  .mobile-drawer.open{ transform: translateY(0); }
+  .mobile-drawer a{ font-family:'Cormorant Garamond',serif; font-size: 28px; color: var(--ink); }
+  .mobile-close{ position:absolute; top:26px; right:28px; background:none; border:none; color:var(--ink); font-size:30px; cursor:pointer; }
+</style>
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<header class="site-nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">Snap <span class="amp">&amp;</span> Story
+      <small>Photo · Video · Decor · Gifting</small>
+    </a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#decor">Decor</a>
+      <a href="#addons">Gifting</a>
+      <a href="#packages">Packages</a>
+      <a href="#gallery">Our Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-gold" href="https://wa.me/918072613838?text=Hi%20Snap%20%26%20Story%2C%20I%27d%20like%20to%20book%20a%20shoot!" target="_blank" rel="noopener">Book on WhatsApp</a>
+      <button class="burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-drawer" id="mobileDrawer">
+  <button class="mobile-close" id="drawerClose" aria-label="Close menu">&times;</button>
+  <a href="#services">Services</a>
+  <a href="#decor">Decor</a>
+  <a href="#addons">Gifting</a>
+  <a href="#packages">Packages</a>
+  <a href="#gallery">Our Projects</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Sholinganallur, Chennai &amp; wherever the moment is</p>
+      <h1>Your moments, <em>framed</em> with care.</h1>
+      <p class="lede">Birthday shoots, personal portraits, and Instagram-ready reels — plus decor for birthdays and proposals, and gift boxes &amp; bouquets made to order. One team, start to story.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="https://wa.me/918072613838?text=Hi%20Snap%20%26%20Story%2C%20I%27d%20like%20to%20book%20a%20shoot!" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-ghost" href="#gallery">See our work</a>
+      </div>
+      <div class="hero-chips">
+        <span class="chip">Birthday shoots</span>
+        <span class="chip">Personal portraits</span>
+        <span class="chip">Instagram reels</span>
+        <span class="chip">Vehicle delivery</span>
+        <span class="chip">Decor</span>
+        <span class="chip">Gift boxes &amp; bouquets</span>
+      </div>
+    </div>
+    <div>
+      <div class="hero-frame">
+        <img src="images/birthday-arch.jpg" alt="Elegant terrace birthday arch decor at night, with balloons and fairy lights">
+        <div class="cap"><span>Terrace celebration</span><b>Snap &amp; Story</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section class="pad" id="services">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">What we shoot</p>
+      <h2>Four kinds of moments. One camera crew.</h2>
+      <p>Tell us what you're celebrating — we bring the lens, the eye, and the edit.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card reveal">
+        <span class="svc-num">I.</span>
+        <h3>Birthday Shoots</h3>
+        <p>Candid coverage of cake, cheer, and everyone in the room — plus posed portraits of the birthday star.</p>
+      </div>
+      <div class="svc-card reveal">
+        <span class="svc-num">II.</span>
+        <h3>Personal &amp; Portrait Shoots</h3>
+        <p>Solo, couple, or family shoots — indoors, outdoors, or wherever your story looks best.</p>
+      </div>
+      <div class="svc-card reveal">
+        <span class="svc-num">III.</span>
+        <h3>Instagram Reels &amp; Photo Shoots</h3>
+        <p>Trend-ready reels and feed-worthy photos, shot and cut for the scroll.</p>
+      </div>
+      <div class="svc-card reveal">
+        <span class="svc-num">IV.</span>
+        <h3>Car &amp; Bike Delivery Shoots</h3>
+        <p>Your delivery day, done right — keys, reveal, and the drive off, framed like launch day.</p>
+      </div>
+      <div class="svc-card reveal">
+        <span class="svc-num">V.</span>
+        <h3>Event Decor</h3>
+        <p>Birthday and proposal decor, set up wherever you imagine it — car, room, or terrace.</p>
+      </div>
+      <div class="svc-card reveal">
+        <span class="svc-num">VI.</span>
+        <h3>Gift Boxes &amp; Bouquets</h3>
+        <p>Customised gift boxes and hand-tied bouquets, made to fit the occasion and the person.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DECOR ===================== -->
+<section class="pad alt" id="decor">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">Decoration</p>
+      <h2>For birthdays. For proposals. Anywhere you point us.</h2>
+      <p>Balloons, fairy lights, florals, and props — set up before you even arrive.</p>
+    </div>
+    <div class="decor-grid">
+      <div class="decor-card reveal">
+        <div class="photo"><img src="images/car-birthday.jpg" alt="Car boot decorated with balloons, a happy birthday banner and fairy lights"></div>
+        <div class="content">
+          <span class="decor-tag">Setting I</span>
+          <h3>Car Back Space</h3>
+          <p>Balloons, lights, and a banner in the boot — for the ride they'll remember.</p>
+        </div>
+      </div>
+      <div class="decor-card reveal">
+        <div class="photo"><img src="images/birthday-room.jpg" alt="Room decorated with a happy birthday banner, balloons, cake and candles"></div>
+        <div class="content">
+          <span class="decor-tag">Setting II</span>
+          <h3>Room</h3>
+          <p>Balloons, banners, and fairy-light walls — surprise-ready before the door opens.</p>
+        </div>
+      </div>
+      <div class="decor-card reveal">
+        <div class="photo"><img src="images/terrace-birthday-new.jpg" alt="Terrace decorated with a glowing balloon arch, happy birthday sign and sparklers"></div>
+        <div class="content">
+          <span class="decor-tag">Setting III</span>
+          <h3>Terrace</h3>
+          <p>An arch, lights, and sparklers against the night sky — for birthdays, proposals, or just because.</p>
+        </div>
+      </div>
+    </div>
+    <div class="decor-note reveal">
+      <span>Birthday decor</span><span class="sep">·</span>
+      <span>Proposal decor</span><span class="sep">·</span>
+      <span>Any location you choose</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GIFT BOX & BOUQUET ===================== -->
+<section class="pad" id="addons">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">Gifting</p>
+      <h2>Gift boxes &amp; bouquets, made to order.</h2>
+      <p>A finishing touch for any shoot or decor booking — or a gift on its own.</p>
+    </div>
+    <div class="addon-grid">
+      <div class="addon-card reveal">
+        <div class="photo"><img src="images/gift-box.jpg" alt="Customised birthday gift box with a teddy bear, perfume, photos, hair accessories and chocolates"></div>
+        <div class="addon-body">
+          <span class="eyebrow">Customised</span>
+          <h3>Gift Box</h3>
+          <div class="addon-price">₹399 <span>starting</span></div>
+          <p>Photos, notes, sweets, and little things they love — packed exactly the way you want it.</p>
+          <a class="btn btn-ghost" href="https://wa.me/918072613838?text=Hi%20Snap%20%26%20Story%2C%20I%27d%20like%20a%20customised%20gift%20box." target="_blank" rel="noopener">Customise yours</a>
+        </div>
+      </div>
+      <div class="addon-card reveal">
+        <div class="photo"><img src="images/bouquet.jpg" alt="Hand-tied bouquet of red roses wrapped in grey and gold paper"></div>
+        <div class="addon-body">
+          <span class="eyebrow">Customised</span>
+          <h3>Bouquet</h3>
+          <div class="addon-price">₹499 <span>starting</span></div>
+          <p>Roses or seasonal blooms, wrapped to match the occasion — birthdays, proposals, or just because.</p>
+          <a class="btn btn-ghost" href="https://wa.me/918072613838?text=Hi%20Snap%20%26%20Story%2C%20I%27d%20like%20a%20customised%20bouquet." target="_blank" rel="noopener">Customise yours</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section class="pad alt" id="process">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">How it works</p>
+      <h2>From WhatsApp message to finished reel.</h2>
+    </div>
+    <div class="process-list">
+      <div class="proc-item reveal">
+        <div class="proc-num">I</div>
+        <h4>Tell us the moment</h4>
+        <p>Occasion, date, and place — birthday, proposal, delivery day, or just a shoot.</p>
+      </div>
+      <div class="proc-item reveal">
+        <div class="proc-num">II</div>
+        <h4>Pick your setup</h4>
+        <p>Shoot, decor, gift box, bouquet — or a combination of them all.</p>
+      </div>
+      <div class="proc-item reveal">
+        <div class="proc-num">III</div>
+        <h4>We set the scene</h4>
+        <p>Lights, balloons, and props are up before you arrive — surprise stays intact.</p>
+      </div>
+      <div class="proc-item reveal">
+        <div class="proc-num">IV</div>
+        <h4>You get the story</h4>
+        <p>Edited photos and reels delivered within 24–48 hours, ready to post.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section class="pad" id="gallery">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">Our Projects</p>
+      <h2>A look at the moments we've already created.</h2>
+      <p>A few of our completed setups — each one planned and installed by our team.</p>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-tile reveal"><img src="images/birthday-arch.jpg" alt="Terrace birthday arch with sparklers"><span class="tag">Project · Rooftop Birthday Arch</span></div>
+      <div class="gal-tile reveal"><img src="images/car-birthday.jpg" alt="Car boot birthday decor"><span class="tag">Project · Car Boot Surprise</span></div>
+      <div class="gal-tile reveal"><img src="images/birthday-room.jpg" alt="Room birthday decor with cake"><span class="tag">Project · Room Reveal</span></div>
+      <div class="gal-tile reveal"><img src="images/gift-box.jpg" alt="Customised gift box"><span class="tag">Project · Customised Gift Box</span></div>
+      <div class="gal-tile reveal"><img src="images/bouquet.jpg" alt="Rose bouquet"><span class="tag">Project · Rose Bouquet</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PACKAGES ===================== -->
+<section class="pad alt" id="packages">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">Packages</p>
+      <h2>Simple pricing, custom moments.</h2>
+      <p>Every shoot is quoted exactly once we know your date and location — these are our starting packages.</p>
+    </div>
+
+    <div class="pkg-group">
+      <div class="pkg-subhead reveal">
+        <div class="pkg-subhead-title">
+          <img src="images/birthday-room.jpg" alt="Birthday room decor with banner and cake">
+          <h3>Birthday Event Packages</h3>
+        </div>
+        <span>Shoot + optional decor</span>
+      </div>
+      <div class="pkg-grid">
+        <div class="pkg-card reveal">
+          <h4>Essential</h4>
+          <div class="pkg-price">₹2,999</div>
+          <p class="pkg-desc">Photo &amp; video coverage of the celebration.</p>
+          <ul class="pkg-list">
+            <li>1–2 hours of coverage</li>
+            <li>Candid + posed photos</li>
+            <li>Edited digital gallery</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Enquire</a>
+        </div>
+        <div class="pkg-card feat reveal">
+          <h4>Signature</h4>
+          <div class="pkg-price">₹4,999</div>
+          <p class="pkg-desc">Fuller coverage for a bigger celebration.</p>
+          <ul class="pkg-list">
+            <li>2–3 hours of coverage</li>
+            <li>Photo + video + 1 edited reel</li>
+            <li>Edited digital gallery</li>
+          </ul>
+          <a class="btn btn-gold" href="#contact">Enquire</a>
+        </div>
+        <div class="pkg-card reveal">
+          <h4>Keepsake</h4>
+          <div class="pkg-price">₹7,999</div>
+          <p class="pkg-desc">Our fullest birthday package, finished with a printed photo album.</p>
+          <ul class="pkg-list">
+            <li>3+ hours of coverage</li>
+            <li>Photo + video + 2 edited reels</li>
+            <li>Printed photo album included</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Enquire</a>
+        </div>
+      </div>
+
+      <div class="album-addon reveal">
+        <div class="album-addon-text">
+          <span class="eyebrow">Optional add-on</span>
+          <h4>Photo Album</h4>
+          <p>Add an album when you need it — available on top of any birthday package.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://wa.me/918072613838?text=Hi%20Snap%20%26%20Story%2C%20I%27d%20like%20to%20add%20a%20photo%20album%20to%20my%20birthday%20package." target="_blank" rel="noopener">Add album</a>
+      </div>
+    </div>
+
+    <div class="pkg-group">
+      <div class="pkg-subhead reveal">
+        <div class="pkg-subhead-title">
+          <img src="images/bouquet.jpg" alt="Rose bouquet for proposal">
+          <h3>Proposal Packages</h3>
+        </div>
+        <span>Decor + discreet shoot</span>
+      </div>
+      <div class="pkg-grid">
+        <div class="pkg-card reveal">
+          <h4>Intimate</h4>
+          <div class="pkg-price">₹3,999</div>
+          <p class="pkg-desc">A quiet, well-lit setup for a car or room proposal.</p>
+          <ul class="pkg-list">
+            <li>Decor at one chosen spot</li>
+            <li>Candid coverage of the moment</li>
+            <li>Edited photos, delivered same week</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Enquire</a>
+        </div>
+        <div class="pkg-card feat reveal">
+          <h4>Classic</h4>
+          <div class="pkg-price">₹5,999</div>
+          <p class="pkg-desc">Fuller decor and coverage for a room or terrace proposal.</p>
+          <ul class="pkg-list">
+            <li>Decor with lights &amp; florals</li>
+            <li>Candid + posed coverage</li>
+            <li>Edited photos + 1 reel</li>
+          </ul>
+          <a class="btn btn-gold" href="#contact">Enquire</a>
+        </div>
+        <div class="pkg-card reveal">
+          <h4>Grand</h4>
+          <div class="pkg-price">₹7,999</div>
+          <p class="pkg-desc">Our fullest proposal setup — decor, shoot, and a finished film.</p>
+          <ul class="pkg-list">
+            <li>Full decor at your chosen setting</li>
+            <li>Complete photo + video coverage</li>
+            <li>Edited film + photo album</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Enquire</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="pkg-note reveal">All prices above are starting packages — gift boxes start at ₹399 and bouquets at ₹499, both fully customisable to what you'd like included. Final quotes depend on date, location, and additions.</p>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">Kind words</p>
+      <h2>Sample testimonials</h2>
+      <p>Placeholder quotes — replace with real client feedback once you have it.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <p class="testi-quote">"They lit up the terrace before we even got upstairs. Felt like a film set for my sister's birthday."</p>
+        <p class="testi-who">Sample client, Chennai</p>
+      </div>
+      <div class="testi-card reveal">
+        <p class="testi-quote">"Booked them for our bike delivery reel — done in an hour, posted the same night."</p>
+        <p class="testi-who">Sample client, Instagram booking</p>
+      </div>
+      <div class="testi-card reveal">
+        <p class="testi-quote">"The car proposal setup and the gift box were exactly what we asked for, kept completely secret until the moment."</p>
+        <p class="testi-who">Sample client, Proposal decor</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="pad alt" id="contact">
+  <div class="wrap contact-wrap">
+    <div class="contact-info reveal">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Let's plan your shoot.</h2>
+      <p>Message us on WhatsApp for the fastest reply, or fill in the form and we'll get back within a day.</p>
+      <ul class="contact-list">
+        <li>
+          <span class="lbl">WhatsApp</span>
+          <span class="val"><a href="https://wa.me/918072613838" target="_blank" rel="noopener">+91 80726 13838</a></span>
+        </li>
+        <li>
+          <span class="lbl">Instagram</span>
+          <span class="val"><a href="https://instagram.com/snapandstory.in" target="_blank" rel="noopener">@snapandstory.in</a></span>
+        </li>
+        <li>
+          <span class="lbl">Email</span>
+          <span class="val"><a href="mailto:snapandstory.in@gmail.com">snapandstory.in@gmail.com</a></span>
+        </li>
+        <li>
+          <span class="lbl">Based in</span>
+          <span class="val">Sholinganallur, Chennai — travel across the city and nearby areas</span>
+        </li>
+      </ul>
+    </div>
+
+    <form class="book-form reveal" id="bookForm">
+      <div class="f-row">
+        <div class="field">
+          <label for="fname">Name</label>
+          <input id="fname" name="name" type="text" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="fphone">Phone</label>
+          <input id="fphone" name="phone" type="tel" placeholder="10-digit number" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="fservice">What do you need?</label>
+        <select id="fservice" name="service">
+          <option>Birthday shoot</option>
+          <option>Personal / portrait shoot</option>
+          <option>Instagram reel shoot</option>
+          <option>Car / bike delivery shoot</option>
+          <option>Birthday decor</option>
+          <option>Proposal decor</option>
+          <option>Gift box</option>
+          <option>Bouquet</option>
+          <option>Shoot + decor combo</option>
+        </select>
+      </div>
+      <div class="f-row">
+        <div class="field">
+          <label for="fdate">Date</label>
+          <input id="fdate" name="date" type="date">
+        </div>
+        <div class="field">
+          <label for="floc">Location</label>
+          <input id="floc" name="location" type="text" placeholder="e.g. Terrace, home">
+        </div>
+      </div>
+      <div class="field">
+        <label for="fmsg">Tell us more</label>
+        <textarea id="fmsg" name="message" placeholder="Occasion, headcount, any special requests..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-gold">Send enquiry</button>
+      <p class="form-hint">This form isn't wired to send yet — connect it to your email, WhatsApp API, or a form service like Formspree before launch.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== DEVELOPER CONTACT ===================== -->
+<section class="pad tight" style="padding-top:70px; padding-bottom:70px;">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="margin-bottom:34px;">
+      <p class="eyebrow" style="justify-content:center;">Site by</p>
+      <h2 style="font-size:clamp(24px,2.8vw,32px);">Contact me for web site developing</h2>
+    </div>
+    <ul class="contact-list reveal" style="max-width:480px; margin:0 auto; border:1px solid var(--line); padding:6px 26px;">
+      <li>
+        <span class="lbl">Phone</span>
+        <span class="val"><a href="tel:+919092787270">+91 90927 87270</a></span>
+      </li>
+      <li>
+        <span class="lbl">Instagram</span>
+        <span class="val"><a href="https://instagram.com/_nexoraa._" target="_blank" rel="noopener">@_nexoraa._</a></span>
+      </li>
+      <li>
+        <span class="lbl">Email</span>
+        <span class="val"><a href="mailto:nexoraa332@gmail.com">nexoraa332@gmail.com</a></span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="wrap foot-inner">
+    <a href="#top" class="logo">Snap <span class="amp">&amp;</span> Story</a>
+    <div class="foot-links">
+      <a href="#services">Services</a>
+      <a href="#decor">Decor</a>
+      <a href="#addons">Gifting</a>
+      <a href="#packages">Packages</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="foot-copy">© 2026 Snap &amp; Story · snapandstory.in</p>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/918072613838?text=Hi%20Snap%20%26%20Story%2C%20I%27d%20like%20to%20book%20a%20shoot!" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M17.6 6.32A8.86 8.86 0 0 0 12.02 3.5c-4.9 0-8.87 3.97-8.87 8.87 0 1.56.41 3.08 1.19 4.42L3 21l4.35-1.32a8.85 8.85 0 0 0 4.67 1.34h.01c4.9 0 8.87-3.98 8.87-8.87a8.83 8.83 0 0 0-2.3-6.83Zm-5.58 13.6h-.01a7.34 7.34 0 0 1-3.75-1.03l-.27-.16-2.79.85.85-2.72-.18-.28a7.36 7.36 0 0 1-1.13-3.9c0-4.07 3.32-7.38 7.4-7.38a7.35 7.35 0 0 1 7.37 7.4c0 4.08-3.32 7.4-7.39 7.4Zm4.05-5.54c-.22-.11-1.31-.65-1.52-.72-.2-.08-.35-.11-.5.11-.15.22-.57.72-.7.87-.13.15-.26.17-.48.06a6.06 6.06 0 0 1-1.78-1.1 6.66 6.66 0 0 1-1.23-1.53c-.13-.22 0-.34.1-.45.1-.1.22-.26.33-.39.11-.13.15-.22.22-.37.07-.15.04-.28-.02-.39-.06-.11-.5-1.2-.68-1.65-.18-.43-.36-.37-.5-.38-.13 0-.28-.01-.43-.01a.83.83 0 0 0-.6.28c-.2.22-.79.77-.79 1.87 0 1.1.81 2.17.92 2.32.11.15 1.6 2.45 3.88 3.43.54.24.97.38 1.3.48.55.17 1.04.15 1.44.09.44-.07 1.31-.53 1.5-1.05.18-.51.18-.95.13-1.05-.05-.1-.2-.16-.42-.27Z" fill="#fff"/></svg>
+</a>
+
+<script>
+  const burger = document.getElementById('burgerBtn');
+  const drawer = document.getElementById('mobileDrawer');
+  const drawerClose = document.getElementById('drawerClose');
+  burger.addEventListener('click', () => { drawer.classList.add('open'); burger.setAttribute('aria-expanded','true'); });
+  drawerClose.addEventListener('click', () => { drawer.classList.remove('open'); burger.setAttribute('aria-expanded','false'); });
+  drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('open')));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  document.getElementById('bookForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('fname').value || 'there';
+    const service = document.getElementById('fservice').value;
+    const msg = `Hi Snap & Story, I'm ${name}. I'm interested in: ${service}. `;
+    window.open('https://wa.me/918072613838?text=' + encodeURIComponent(msg), '_blank');
+  });
+</script>
+
+</body>
+</html>
