@@ -957,5 +957,48 @@
   const app = initializeApp(firebaseConfig);
   const analytics = getAnalytics(app);
 </script>
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
+  import {
+    getFirestore,
+    collection,
+    addDoc,
+    serverTimestamp
+  } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyBxK7QaqHJ-oCBi3T5PfV3oWOt46bs0Cj8",
+    authDomain: "snapandstory-c9783.firebaseapp.com",
+    projectId: "snapandstory-c9783",
+    storageBucket: "snapandstory-c9783.firebasestorage.app",
+    messagingSenderId: "246713364434",
+    appId: "1:246713364434:web:34668d3c5811685c63620b",
+    measurementId: "G-NPZ7ML44E1"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  // Save booking to Firestore
+  document.getElementById("bookForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("fname").value;
+    const service = document.getElementById("fservice").value;
+
+    try {
+      await addDoc(collection(db, "booking"), {
+        name: name,
+        service: service,
+        createdAt: serverTimestamp()
+      });
+
+      console.log("Booking saved successfully!");
+
+    } catch (error) {
+      console.error("Error saving booking:", error);
+    }
+  });
+</script>
 </body>
 </html>
