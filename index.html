@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Snap &amp; Story — Photo &amp; Video Shoots, Event Decor, Gift Boxes &amp; Bouquets</title>
+<title>Snap &amp; Story ‚Äî Photo &amp; Video Shoots, Event Decor, Gift Boxes &amp; Bouquets</title>
 <meta name="description" content="Snap & Story: birthday shoots, personal portraits, Instagram reels, car & bike delivery shoots, decor for birthdays and proposals, and customised gift boxes & bouquets.">
   <meta name="keywords"
       content="photography, wedding photography, videography, event decoration, birthday photography, wedding videography, gift boxes, bouquets, photo studio">
@@ -31,7 +31,7 @@
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg: #FBF7EF;
@@ -49,6 +49,10 @@
     --shadow: 0 24px 60px rgba(43,36,32,0.12);
     --radius: 4px;
     --maxw: 1180px;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'Manrope', system-ui, sans-serif;
+    --gold-grad: linear-gradient(120deg, #8C6420 0%, #C9A15A 30%, #F1DDA8 50%, #C9A15A 70%, #8C6420 100%);
+    --ease: cubic-bezier(.22,.8,.24,1);
   }
 
   *,*::before,*::after{ box-sizing: border-box; }
@@ -57,7 +61,7 @@
     margin:0;
     background: var(--bg);
     color: var(--ink);
-    font-family: 'Jost', sans-serif;
+    font-family: var(--sans);
     font-weight: 300;
     font-size: 16px;
     line-height: 1.7;
@@ -65,7 +69,7 @@
     overflow-x: hidden;
   }
   h1,h2,h3,h4{
-    font-family: 'Cormorant Garamond', serif;
+    font-family: var(--serif);
     font-weight: 500;
     letter-spacing: 0.005em;
     margin: 0 0 0.4em;
@@ -80,7 +84,7 @@
   section{ position: relative; }
 
   .eyebrow{
-    font-family:'Jost', sans-serif;
+    font-family:var(--sans);
     font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.28em;
@@ -127,12 +131,12 @@
     display:flex; align-items:center; justify-content:space-between;
   }
   .logo{
-    font-family:'Cormorant Garamond', serif; font-size: 24px; font-weight:600;
+    font-family:var(--serif); font-size: 24px; font-weight:600;
     color: var(--ink); display:flex; flex-direction:column; line-height:1; letter-spacing:.01em;
   }
   .logo .amp{ color: var(--gold); font-style: italic; font-weight:500; }
   .logo small{
-    font-family:'Jost', sans-serif; font-size:9px; letter-spacing:.32em; font-weight:500;
+    font-family:var(--sans); font-size:9px; letter-spacing:.32em; font-weight:500;
     color: var(--muted); text-transform:uppercase; margin-top:6px;
   }
   nav.links{ display:flex; gap: 36px; align-items:center; }
@@ -150,7 +154,7 @@
 
   .btn{
     display:inline-flex; align-items:center; gap:8px;
-    font-family:'Jost',sans-serif; font-weight:500; font-size:13.5px; letter-spacing:.04em;
+    font-family:var(--sans); font-weight:500; font-size:13.5px; letter-spacing:.04em;
     padding: 13px 26px; cursor:pointer; border:1px solid transparent;
     transition: transform .2s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease, color .2s ease;
     white-space: nowrap; border-radius: var(--radius);
@@ -199,7 +203,7 @@
   .hero-ctas{ display:flex; gap:14px; flex-wrap:wrap; margin-bottom: 36px; }
   .hero-chips{ display:flex; flex-wrap:wrap; gap:10px; }
   .chip{
-    font-family:'Jost',monospace; font-size:11.5px; letter-spacing:.03em; font-weight:400;
+    font-family:var(--sans); font-size:11.5px; letter-spacing:.03em; font-weight:400;
     color: var(--ink-soft); border:1px solid var(--line); padding:8px 15px; border-radius:999px;
   }
 
@@ -211,7 +215,7 @@
   .hero-frame img{ width:100%; height: 460px; object-fit: cover; }
   .hero-frame .cap{
     display:flex; justify-content:space-between; align-items:center;
-    padding-top: 14px; font-family:'Jost',sans-serif; font-size:11px; letter-spacing:.08em;
+    padding-top: 14px; font-family:var(--sans); font-size:11px; letter-spacing:.08em;
     text-transform:uppercase; color: var(--muted);
   }
   .hero-frame .cap b{ color: var(--gold); font-weight:500; }
@@ -237,7 +241,7 @@
     transition: background .25s ease;
   }
   .svc-card:hover{ background: var(--bg-deep); }
-  .svc-num{ font-family:'Cormorant Garamond',serif; color: var(--gold); font-size:15px; letter-spacing:.06em; font-style:italic; }
+  .svc-num{ font-family:var(--serif); color: var(--gold); font-size:15px; letter-spacing:.06em; font-style:italic; }
   .svc-card h3{ font-size: 22px; margin-top:12px; margin-bottom:10px; }
   .svc-card p{ font-size: 14.5px; margin-bottom:0; }
 
@@ -251,7 +255,7 @@
   .decor-card:hover .photo img{ transform: scale(1.04); }
   .decor-card .content{ padding: 22px 24px 26px; }
   .decor-tag{
-    font-family:'Jost',sans-serif; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase;
+    font-family:var(--sans); font-size:10.5px; letter-spacing:.18em; text-transform:uppercase;
     color: var(--gold); margin-bottom: 8px; display:block; font-weight:500;
   }
   .decor-card h3{ font-size: 24px; margin-bottom: 8px; }
@@ -259,7 +263,7 @@
 
   .decor-note{
     margin-top: 40px; display:flex; gap:16px; align-items:center; justify-content:center; flex-wrap:wrap;
-    font-family:'Jost',sans-serif; font-size:12.5px; color: var(--muted); letter-spacing:.05em;
+    font-family:var(--sans); font-size:12.5px; color: var(--muted); letter-spacing:.05em;
   }
   .decor-note .sep{ color: var(--gold); }
 
@@ -271,8 +275,8 @@
   .addon-card .photo{ aspect-ratio: 3/4; overflow:hidden; }
   .addon-card .photo img{ width:100%; height:100%; object-fit:cover; }
   .addon-body{ padding: 28px 26px; display:flex; flex-direction:column; justify-content:center; }
-  .addon-price{ font-family:'Cormorant Garamond',serif; font-size:28px; color: var(--gold); margin: 6px 0 12px; }
-  .addon-price span{ font-family:'Jost',sans-serif; font-size:12px; color: var(--muted); font-weight:400; }
+  .addon-price{ font-family:var(--serif); font-size:28px; color: var(--gold); margin: 6px 0 12px; }
+  .addon-price span{ font-family:var(--sans); font-size:12px; color: var(--muted); font-weight:400; }
   .addon-body p{ font-size:14px; }
   .addon-body .btn{ align-self:flex-start; margin-top: 10px; }
 
@@ -282,7 +286,7 @@
   .proc-num{
     width:56px; height:56px; border-radius:50%; margin: 0 auto 20px; background: var(--bg-card);
     border:1px solid var(--line-hi); display:flex; align-items:center; justify-content:center;
-    font-family:'Cormorant Garamond',serif; font-size:20px; color: var(--gold); font-style:italic;
+    font-family:var(--serif); font-size:20px; color: var(--gold); font-style:italic;
   }
   .proc-item h4{ font-size:18px; margin-bottom:8px; }
   .proc-item p{ font-size: 14px; }
@@ -300,7 +304,7 @@
   .gal-tile .tag{
     position:absolute; left:0; right:0; bottom:0; padding: 14px 14px 12px;
     background: linear-gradient(0deg, rgba(20,16,12,0.75), transparent);
-    font-family:'Jost',sans-serif; font-size:10.5px; letter-spacing:.06em; color:#fff;
+    font-family:var(--sans); font-size:10.5px; letter-spacing:.06em; color:#fff;
   }
 
   /* ---------- PACKAGES ---------- */
@@ -308,7 +312,7 @@
   .pkg-subhead-title{ display:flex; align-items:center; gap:18px; }
   .pkg-subhead-title img{ width:64px; height:64px; object-fit:cover; border:1px solid var(--line); flex-shrink:0; }
   .pkg-subhead h3{ font-size: 26px; margin:0; }
-  .pkg-subhead span{ font-family:'Jost',sans-serif; font-size:12.5px; letter-spacing:.08em; color: var(--muted); text-transform:uppercase; }
+  .pkg-subhead span{ font-family:var(--sans); font-size:12.5px; letter-spacing:.08em; color: var(--muted); text-transform:uppercase; }
   .pkg-group{ margin-bottom: 64px; }
   .pkg-group:last-child{ margin-bottom:0; }
   .pkg-grid{ display:grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
@@ -319,12 +323,12 @@
   .pkg-card.feat{ border-color: var(--gold); position:relative; }
   .pkg-card.feat::after{
     content:'MOST BOOKED'; position:absolute; top:-12px; left:28px;
-    font-family:'Jost',sans-serif; font-size:9.5px; letter-spacing:.14em;
+    font-family:var(--sans); font-size:9.5px; letter-spacing:.14em;
     background: var(--gold); color:#fff; padding: 6px 13px; font-weight:600;
   }
   .pkg-card h4{ font-size:22px; margin-bottom:4px; }
-  .pkg-price{ font-family:'Cormorant Garamond',serif; font-size: 34px; color: var(--gold); margin: 8px 0 6px; }
-  .pkg-price span{ font-family:'Jost',sans-serif; font-size:12.5px; color: var(--muted); font-weight:400; }
+  .pkg-price{ font-family:var(--serif); font-size: 34px; color: var(--gold); margin: 8px 0 6px; }
+  .pkg-price span{ font-family:var(--sans); font-size:12.5px; color: var(--muted); font-weight:400; }
   .pkg-desc{ font-size:13.5px; margin-bottom: 22px; }
   .pkg-list{ margin: 0 0 28px; flex-grow:1; }
   .pkg-list li{
@@ -332,9 +336,9 @@
     display:flex; gap:10px; align-items:flex-start;
   }
   .pkg-list li:first-child{ border-top:none; }
-  .pkg-list li::before{ content:'✦'; color: var(--gold); font-size:10px; margin-top:4px; }
+  .pkg-list li::before{ content:'‚ú¶'; color: var(--gold); font-size:10px; margin-top:4px; }
   .pkg-note{
-    margin-top: 34px; font-size: 13px; color: var(--muted); font-family:'Jost',sans-serif;
+    margin-top: 34px; font-size: 13px; color: var(--muted); font-family:var(--sans);
     border: 1px dashed var(--line); padding: 16px 18px;
   }
 
@@ -353,8 +357,8 @@
   .testi-card{
     background: var(--bg-card); border:1px solid var(--line); padding: 30px;
   }
-  .testi-quote{ font-family:'Cormorant Garamond',serif; font-style:italic; font-size:19px; color:var(--ink); line-height:1.5; }
-  .testi-who{ margin-top: 18px; font-family:'Jost',sans-serif; font-size:11.5px; color: var(--muted); letter-spacing:.06em; text-transform:uppercase; }
+  .testi-quote{ font-family:var(--serif); font-style:italic; font-size:19px; color:var(--ink); line-height:1.5; }
+  .testi-who{ margin-top: 18px; font-family:var(--sans); font-size:11.5px; color: var(--muted); letter-spacing:.06em; text-transform:uppercase; }
 
   /* ---------- CONTACT ---------- */
   .contact-wrap{ display:grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items:start; }
@@ -365,7 +369,7 @@
   }
   .contact-list li:first-child{ border-top:none; }
   .contact-list .lbl{
-    font-family:'Jost',sans-serif; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase;
+    font-family:var(--sans); font-size:10.5px; letter-spacing:.14em; text-transform:uppercase;
     color: var(--gold); width: 110px; flex-shrink:0; padding-top:2px; font-weight:500;
   }
   .contact-list .val{ color: var(--ink); font-size:15px; }
@@ -377,12 +381,12 @@
   .f-row{ display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
   .field{ margin-bottom: 18px; }
   .field label{
-    display:block; font-family:'Jost',sans-serif; font-size:11px; letter-spacing:.08em;
+    display:block; font-family:var(--sans); font-size:11px; letter-spacing:.08em;
     color: var(--muted); margin-bottom:8px; text-transform:uppercase;
   }
   .field input, .field select, .field textarea{
     width:100%; background: var(--bg); border:1px solid var(--line); color: var(--ink);
-    padding: 13px 14px; font-family:'Jost',sans-serif; font-weight:300; font-size:14.5px;
+    padding: 13px 14px; font-family:var(--sans); font-weight:300; font-size:14.5px;
     transition: border-color .2s ease;
   }
   .field input:focus, .field select:focus, .field textarea:focus{ border-color: var(--gold); outline:none; }
@@ -398,7 +402,7 @@
   .foot-links{ display:flex; gap: 24px; }
   .foot-links a{ font-size: 13.5px; color: var(--ink-soft); }
   .foot-links a:hover{ color: var(--gold); }
-  .foot-copy{ font-size:12px; color: var(--muted); font-family:'Jost',sans-serif; letter-spacing:.03em; }
+  .foot-copy{ font-size:12px; color: var(--muted); font-family:var(--sans); letter-spacing:.03em; }
 
   /* ---------- REVEAL ---------- */
   .reveal{ opacity:0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
@@ -449,17 +453,243 @@
     transform: translateY(-100%); transition: transform .35s ease;
   }
   .mobile-drawer.open{ transform: translateY(0); }
-  .mobile-drawer a{ font-family:'Cormorant Garamond',serif; font-size: 28px; color: var(--ink); }
+  .mobile-drawer a{ font-family:var(--serif); font-size: 28px; color: var(--ink); }
   .mobile-close{ position:absolute; top:26px; right:28px; background:none; border:none; color:var(--ink); font-size:30px; cursor:pointer; }
+
+  /* =====================================================
+     PREMIUM LAYER ‚Äî typography, motion & finish
+     ===================================================== */
+  body{ font-weight: 400; font-size: 15.5px; line-height: 1.75; letter-spacing: .005em; }
+  p{ font-weight: 400; }
+  h1,h2,h3,h4{ font-weight: 500; letter-spacing: -0.012em; line-height: 1.15; }
+  .hero h1{ font-weight: 500; letter-spacing: -0.02em; line-height: 1.05; }
+  .hero h1 em, .logo .amp{ font-weight: 400; }
+  .svc-num, .proc-num{ font-style: italic; }
+
+  /* subtle film grain over the whole page */
+  body::after{
+    content:''; position:fixed; inset:0; pointer-events:none; z-index: 300; opacity:.05; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* gold foil text */
+  .gold-text, .hero h1 em, .pkg-price, .addon-price{
+    background: var(--gold-grad); background-size: 220% 100%;
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    animation: foil 6s linear infinite;
+  }
+  .pkg-price span, .addon-price span{ -webkit-text-fill-color: var(--muted); }
+  @keyframes foil{ from{ background-position: 0% 0; } to{ background-position: 220% 0; } }
+
+  /* ---------- preloader ---------- */
+  .preloader{
+    position: fixed; inset:0; z-index: 500; background: var(--ink);
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:18px;
+    transition: transform 1s var(--ease) .1s;
+  }
+  .preloader.done{ transform: translateY(-100%); }
+  .preloader .pl-logo{ font-family: var(--serif); font-size: clamp(34px,5vw,54px); color: var(--bg); opacity:0; animation: plIn 1s var(--ease) .15s forwards; }
+  .preloader .pl-logo em{ font-style: italic; color: var(--gold-soft); }
+  .preloader .pl-bar{ width: 140px; height:1px; background: rgba(251,247,239,.15); overflow:hidden; }
+  .preloader .pl-bar::after{ content:''; display:block; height:100%; width:100%; background: var(--gold-soft); transform: scaleX(0); transform-origin:left; animation: plBar 1.1s var(--ease) .2s forwards; }
+  @keyframes plIn{ from{ opacity:0; transform: translateY(14px); letter-spacing:.12em; } to{ opacity:1; transform:none; letter-spacing:0; } }
+  @keyframes plBar{ to{ transform: scaleX(1); } }
+
+  /* ---------- scroll progress ---------- */
+  .scroll-progress{
+    position: fixed; top:0; left:0; height:2px; width:100%; z-index: 150;
+    background: var(--gold-grad); transform-origin: left; transform: scaleX(0);
+  }
+
+  /* ---------- nav on scroll ---------- */
+  header.site-nav{ transition: background .4s ease, box-shadow .4s ease, border-color .4s ease; }
+  .nav-inner{ transition: padding .4s var(--ease); }
+  header.site-nav.scrolled{ background: rgba(251,247,239,0.82); box-shadow: 0 10px 30px rgba(43,36,32,.08); border-color: transparent; }
+  header.site-nav.scrolled .nav-inner{ padding-top: 12px; padding-bottom: 12px; }
+
+  /* ---------- buttons: shine sweep + lift ---------- */
+  .btn{ position: relative; overflow: hidden; isolation:isolate; transition: transform .35s var(--ease), box-shadow .35s var(--ease), background .35s ease, border-color .35s ease, color .35s ease; }
+  .btn::before{
+    content:''; position:absolute; top:0; left:-75%; width:50%; height:100%; z-index:-1;
+    background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent);
+    transform: skewX(-20deg); transition: left .7s var(--ease);
+  }
+  .btn:hover::before{ left: 125%; }
+  .btn:hover{ transform: translateY(-2px); box-shadow: 0 12px 26px rgba(43,36,32,.16); }
+  .btn-gold:hover{ background: var(--gold); }
+
+  /* ---------- hero entrance ---------- */
+  .hero .eyebrow, .hero h1, .hero .lede, .hero-ctas, .hero-chips .chip{ opacity:0; transform: translateY(26px); }
+  body.loaded .hero .eyebrow, body.loaded .hero h1, body.loaded .hero .lede, body.loaded .hero-ctas, body.loaded .hero-chips .chip{
+    animation: rise 1.1s var(--ease) forwards;
+  }
+  body.loaded .hero h1{ animation-delay: .12s; }
+  body.loaded .hero .lede{ animation-delay: .26s; }
+  body.loaded .hero-ctas{ animation-delay: .38s; }
+  body.loaded .hero-chips .chip:nth-child(1){ animation-delay: .50s; }
+  body.loaded .hero-chips .chip:nth-child(2){ animation-delay: .56s; }
+  body.loaded .hero-chips .chip:nth-child(3){ animation-delay: .62s; }
+  body.loaded .hero-chips .chip:nth-child(4){ animation-delay: .68s; }
+  body.loaded .hero-chips .chip:nth-child(5){ animation-delay: .74s; }
+  body.loaded .hero-chips .chip:nth-child(6){ animation-delay: .80s; }
+  @keyframes rise{ to{ opacity:1; transform:none; } }
+
+  .hero-frame{ opacity:0; clip-path: inset(100% 0 0 0); transition: box-shadow .5s ease; }
+  body.loaded .hero-frame{ animation: frameIn 1.4s var(--ease) .3s forwards; }
+  @keyframes frameIn{ to{ opacity:1; clip-path: inset(0 0 0 0); } }
+  .hero-frame .img-wrap{ overflow:hidden; }
+  .hero-frame img{ animation: kenburns 16s ease-in-out infinite alternate; }
+  @keyframes kenburns{ from{ transform: scale(1.02); } to{ transform: scale(1.12) translate(-1.5%, -1%); } }
+  .hero-float{ position:relative; max-width:380px; margin:0 auto; }
+  .hero-float::before{
+    content:''; position:absolute; inset: 0; border:1px solid var(--line-hi); pointer-events:none;
+    transform: translate(22px, 22px); z-index:-1; opacity:0; transition: opacity 1s ease 1.2s;
+  }
+  body.loaded .hero-float::before{ opacity:1; }
+  .hero-float{ animation: floaty 7s ease-in-out infinite; transition: translate .8s var(--ease); }
+  @keyframes floaty{ 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-12px); } }
+  .chip{ transition: border-color .3s ease, color .3s ease, background .3s ease; }
+  .chip:hover{ border-color: var(--gold); color: var(--gold); background: rgba(201,161,90,.06); }
+
+  /* soft glowing orbs behind hero */
+  .hero .orb{ position:absolute; border-radius:50%; filter: blur(60px); pointer-events:none; z-index:0; }
+  .hero .orb.a{ width: 380px; height:380px; right: 6%; top: 8%; background: rgba(201,161,90,.22); animation: drift 14s ease-in-out infinite alternate; }
+  .hero .orb.b{ width: 300px; height:300px; left: -60px; bottom: 4%; background: rgba(123,59,62,.12); animation: drift 18s ease-in-out infinite alternate-reverse; }
+  @keyframes drift{ from{ transform: translate(0,0) scale(1); } to{ transform: translate(-40px, 30px) scale(1.12); } }
+
+  /* scroll cue */
+  .scroll-cue{ position:absolute; left:50%; bottom: 26px; transform: translateX(-50%); z-index:2;
+    font-size:10px; letter-spacing:.3em; text-transform:uppercase; color: var(--muted); display:flex; flex-direction:column; align-items:center; gap:10px; }
+  .scroll-cue i{ width:1px; height:44px; background: linear-gradient(var(--gold), transparent); animation: cue 2.2s ease-in-out infinite; transform-origin: top; }
+  @keyframes cue{ 0%{ transform: scaleY(0); opacity:1; } 60%{ transform: scaleY(1); opacity:1; } 100%{ transform: scaleY(1); opacity:0; } }
+
+  /* ---------- marquee ribbon ---------- */
+  .marquee{ background: var(--ink); color: var(--bg); overflow:hidden; padding: 20px 0; border-top: 1px solid rgba(201,161,90,.35); border-bottom: 1px solid rgba(201,161,90,.35); }
+  .marquee-track{ display:flex; width:max-content; animation: marquee 38s linear infinite; }
+  .marquee:hover .marquee-track{ animation-play-state: paused; }
+  .marquee span{ font-family: var(--serif); font-style: italic; font-size: clamp(20px,2.4vw,28px); padding: 0 28px; white-space:nowrap; display:flex; align-items:center; gap: 56px; }
+  .marquee span::after{ content:'‚ú¶'; font-style:normal; font-size: 13px; color: var(--gold-soft); }
+  @keyframes marquee{ to{ transform: translateX(-50%); } }
+
+  /* ---------- reveal system (staggered, richer) ---------- */
+  .reveal{ opacity:0; transform: translateY(40px); transition: opacity 1s var(--ease), transform 1s var(--ease); transition-delay: var(--d, 0s); }
+  .reveal.in{ opacity:1; transform:none; }
+  /* clip the inner photo, never the observed element itself (a clipped target never registers as visible) */
+  .decor-card.reveal .photo, .addon-card.reveal .photo, .gal-tile.reveal .gal-inner{ clip-path: inset(0 0 100% 0); transition: clip-path 1.2s var(--ease); transition-delay: var(--d, 0s); }
+  .decor-card.reveal.in .photo, .addon-card.reveal.in .photo, .gal-tile.reveal.in .gal-inner{ clip-path: inset(0 0 0 0); }
+  .gal-inner{ position:absolute; inset:0; overflow:hidden; }
+  .sec-head h2{ position:relative; }
+  .sec-head.center .eyebrow::after{ content:''; width:26px; height:1px; background: var(--gold); display:inline-block; }
+
+  /* ---------- cards: lift, glow, gold edge ---------- */
+  .svc-card{ position:relative; transition: background .4s ease, opacity 1s var(--ease), transform 1s var(--ease); transition-delay: var(--d,0s); }
+  .svc-card::after{ content:''; position:absolute; left:0; bottom:0; height:2px; width:100%; background: var(--gold-grad); transform: scaleX(0); transform-origin:left; transition: transform .6s var(--ease); }
+  .svc-card:hover::after{ transform: scaleX(1); }
+  .svc-card:hover{ background: var(--bg-card); }
+  .svc-card h3{ transition: color .3s ease, transform .5s var(--ease); }
+  .svc-card:hover h3{ color: var(--wine); transform: translateX(4px); }
+
+  .decor-card, .addon-card, .pkg-card, .testi-card, form.book-form{ transition: opacity 1s var(--ease), transform .8s var(--ease), box-shadow .6s var(--ease), border-color .4s ease; transition-delay: var(--d,0s); }
+  .decor-card:hover, .addon-card:hover, .pkg-card:hover, .testi-card:hover{
+    transform: translateY(-8px); box-shadow: 0 30px 60px -20px rgba(43,36,32,.25); border-color: var(--line-hi);
+  }
+  .decor-card .photo img, .addon-card .photo img, .gal-tile img{ transition: transform 1.2s var(--ease), filter .6s ease; }
+  .decor-card:hover .photo img, .addon-card:hover .photo img{ transform: scale(1.08); }
+  .gal-tile:hover img{ transform: scale(1.1); filter: brightness(.9); }
+  .gal-tile .tag{ transform: translateY(8px); opacity:.85; transition: transform .5s var(--ease), opacity .5s ease; }
+  .gal-tile:hover .tag{ transform:none; opacity:1; }
+
+  .pkg-card.feat{ background: linear-gradient(180deg, #FFFDF8, #FBF3E2); box-shadow: 0 24px 50px -24px rgba(168,127,46,.45); }
+  .pkg-card.feat::after{ background: var(--gold-grad); background-size: 220% 100%; animation: foil 6s linear infinite; }
+  .pkg-card.feat:hover{ transform: translateY(-10px); }
+
+  .proc-num{ transition: transform .6s var(--ease), background .4s ease, color .4s ease, box-shadow .4s ease; }
+  .proc-item:hover .proc-num{ transform: rotate(-8deg) scale(1.08); background: var(--ink); color: var(--gold-soft); box-shadow: 0 0 0 6px rgba(201,161,90,.15); }
+  .process-list{ position:relative; }
+  .process-list::before{ content:''; position:absolute; top:28px; left:12.5%; right:12.5%; height:1px; background: linear-gradient(90deg, transparent, var(--line-hi), transparent); transform: scaleX(0); transition: transform 1.6s var(--ease) .3s; }
+  .process-list.in::before{ transform: scaleX(1); }
+  .proc-num{ position:relative; z-index:1; }
+
+  .testi-card{ position:relative; overflow:hidden; }
+  .testi-card::before{ content:'\201C'; position:absolute; top:-18px; right:18px; font-family: var(--serif); font-size: 120px; color: rgba(201,161,90,.16); line-height:1; }
+
+  .field input, .field select, .field textarea{ transition: border-color .3s ease, box-shadow .3s ease, background .3s ease; }
+  .field input:focus, .field select:focus, .field textarea:focus{ box-shadow: 0 0 0 4px rgba(201,161,90,.14); background: #fff; }
+
+  .wa-fab{ transition: transform .4s var(--ease), background .3s ease; }
+  .wa-fab::before{ content:''; position:absolute; inset:0; border-radius:50%; border:1px solid var(--gold-soft); animation: pulse 2.6s ease-out infinite; }
+  @keyframes pulse{ from{ transform: scale(1); opacity:.8; } to{ transform: scale(1.7); opacity:0; } }
+
+  .logo{ transition: opacity .3s ease; }
+  .logo{ display:inline-block; white-space:nowrap; }
+  .logo small{ display:block; }
+  .logo:hover .amp{ display:inline-block; animation: wiggle .8s var(--ease); }
+  @keyframes wiggle{ 30%{ transform: rotate(-12deg) scale(1.15); } 60%{ transform: rotate(6deg); } }
+
+  @media (max-width: 980px){
+    .process-list::before{ display:none; }
+    .scroll-cue{ display:none; }
+    .hero .orb.a{ width:240px; height:240px; }
+  }
+  /* ---------- background animation ---------- */
+  #bgSparkles{ position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index: 60; }
+  section.pad{ overflow:hidden; isolation:isolate; }
+  section.pad::before{
+    content:''; position:absolute; inset:-20%; z-index:-1; pointer-events:none;
+    background:
+      radial-gradient(closest-side, rgba(201,161,90,.16), transparent) 0 0 / 46% 46% no-repeat,
+      radial-gradient(closest-side, rgba(123,59,62,.08), transparent) 100% 100% / 40% 40% no-repeat,
+      radial-gradient(closest-side, rgba(201,161,90,.10), transparent) 100% 0 / 34% 34% no-repeat;
+    animation: glowMove 26s ease-in-out infinite alternate;
+  }
+  section.pad:nth-of-type(even)::before{ animation-duration: 32s; animation-direction: alternate-reverse; }
+  @keyframes glowMove{
+    0%  { background-position: 0% 0%, 100% 100%, 100% 0%; }
+    50% { background-position: 60% 30%, 30% 70%, 70% 60%; }
+    100%{ background-position: 100% 80%, 0% 20%, 20% 100%; }
+  }
+  .hero::after{
+    content:''; position:absolute; inset:0; pointer-events:none; z-index:1; opacity:.5;
+    background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 80px 80px;
+    -webkit-mask-image: radial-gradient(ellipse 60% 70% at 70% 40%, #000, transparent 75%);
+            mask-image: radial-gradient(ellipse 60% 70% at 70% 40%, #000, transparent 75%);
+    animation: gridPan 40s linear infinite;
+  }
+  @keyframes gridPan{ to{ background-position: 80px 80px, 80px 80px; } }
+  .marquee{ background: linear-gradient(110deg, #2B2420, #3A2E25, #2B2420, #3d2a2c, #2B2420); background-size: 300% 100%; animation: inkShift 18s ease-in-out infinite alternate; }
+  @keyframes inkShift{ to{ background-position: 100% 0; } }
+
+  @media (max-width: 560px){
+    .nav-cta .btn{ display:none; }
+    .nav-inner{ padding-left:22px; padding-right:22px; }
+  }
+  @media (hover: none){
+    .decor-card:hover, .addon-card:hover, .pkg-card:hover, .testi-card:hover{ transform:none; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .preloader{ display:none; }
+    .hero .eyebrow, .hero h1, .hero .lede, .hero-ctas, .hero-chips .chip, .hero-frame{ opacity:1 !important; transform:none !important; clip-path:none !important; }
+    .reveal, .decor-card.reveal .photo, .addon-card.reveal .photo, .gal-tile.reveal .gal-inner{ opacity:1 !important; transform:none !important; clip-path:none !important; }
+    .marquee-track{ animation: none; }
+    #bgSparkles{ display:none; }
+    section.pad::before, .hero::after, .marquee{ animation: none !important; }
+  }
 </style>
 </head>
 <body>
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="pl-logo">Snap <em>&amp;</em> Story</div>
+  <div class="pl-bar"></div>
+</div>
+<div class="scroll-progress" id="scrollProgress"></div>
+<canvas id="bgSparkles" aria-hidden="true"></canvas>
 
 <!-- ===================== NAV ===================== -->
 <header class="site-nav">
   <div class="nav-inner">
     <a href="#top" class="logo">Snap <span class="amp">&amp;</span> Story
-      <small>Photo · Video · Decor · Gifting</small>
+      <small>Photo ¬∑ Video ¬∑ Decor ¬∑ Gifting</small>
     </a>
     <nav class="links">
       <a href="#services">Services</a>
@@ -490,11 +720,12 @@
 
 <!-- ===================== HERO ===================== -->
 <section class="hero" id="top">
+  <span class="orb a"></span><span class="orb b"></span>
   <div class="wrap hero-grid">
     <div>
       <p class="eyebrow">Sholinganallur, Chennai &amp; wherever the moment is</p>
-      <h1>Your moments, <em>framed</em> with care.</h1>
-      <p class="lede">Birthday shoots, personal portraits, and Instagram-ready reels — plus decor for birthdays and proposals, and gift boxes &amp; bouquets made to order. One team, start to story.</p>
+      <h1>Your moments, <em>framed</em> with&nbsp;care.</h1>
+      <p class="lede">Birthday shoots, personal portraits, and Instagram-ready reels ‚Äî plus decor for birthdays and proposals, and gift boxes &amp; bouquets made to order. One team, start to story.</p>
       <div class="hero-ctas">
         <a class="btn btn-gold" href="https://wa.me/918072613838?text=Hi%20Snap%20%26%20Story%2C%20I%27d%20like%20to%20book%20a%20shoot!" target="_blank" rel="noopener">Book on WhatsApp</a>
         <a class="btn btn-ghost" href="#gallery">See our work</a>
@@ -508,14 +739,23 @@
         <span class="chip">Gift boxes &amp; bouquets</span>
       </div>
     </div>
-    <div>
+    <div class="hero-float">
       <div class="hero-frame">
-        <img src="images/birthday-arch.jpg" alt="Elegant terrace birthday arch decor at night, with balloons and fairy lights">
+        <div class="img-wrap"><img src="images/birthday-arch.jpg" alt="Elegant terrace birthday arch decor at night, with balloons and fairy lights"></div>
         <div class="cap"><span>Terrace celebration</span><b>Snap &amp; Story</b></div>
       </div>
     </div>
   </div>
+  <div class="scroll-cue" aria-hidden="true">Scroll<i></i></div>
 </section>
+
+<!-- ===================== MARQUEE ===================== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Birthday shoots</span><span>Proposal decor</span><span>Instagram reels</span><span>Portraits</span><span>Car &amp; bike deliveries</span><span>Gift boxes</span><span>Bouquets</span>
+    <span>Birthday shoots</span><span>Proposal decor</span><span>Instagram reels</span><span>Portraits</span><span>Car &amp; bike deliveries</span><span>Gift boxes</span><span>Bouquets</span>
+  </div>
+</div>
 
 <!-- ===================== SERVICES ===================== -->
 <section class="pad" id="services">
@@ -523,18 +763,18 @@
     <div class="sec-head center reveal">
       <p class="eyebrow" style="justify-content:center;">What we shoot</p>
       <h2>Four kinds of moments. One camera crew.</h2>
-      <p>Tell us what you're celebrating — we bring the lens, the eye, and the edit.</p>
+      <p>Tell us what you're celebrating ‚Äî we bring the lens, the eye, and the edit.</p>
     </div>
     <div class="svc-grid">
       <div class="svc-card reveal">
         <span class="svc-num">I.</span>
         <h3>Birthday Shoots</h3>
-        <p>Candid coverage of cake, cheer, and everyone in the room — plus posed portraits of the birthday star.</p>
+        <p>Candid coverage of cake, cheer, and everyone in the room ‚Äî plus posed portraits of the birthday star.</p>
       </div>
       <div class="svc-card reveal">
         <span class="svc-num">II.</span>
         <h3>Personal &amp; Portrait Shoots</h3>
-        <p>Solo, couple, or family shoots — indoors, outdoors, or wherever your story looks best.</p>
+        <p>Solo, couple, or family shoots ‚Äî indoors, outdoors, or wherever your story looks best.</p>
       </div>
       <div class="svc-card reveal">
         <span class="svc-num">III.</span>
@@ -544,12 +784,12 @@
       <div class="svc-card reveal">
         <span class="svc-num">IV.</span>
         <h3>Car &amp; Bike Delivery Shoots</h3>
-        <p>Your delivery day, done right — keys, reveal, and the drive off, framed like launch day.</p>
+        <p>Your delivery day, done right ‚Äî keys, reveal, and the drive off, framed like launch day.</p>
       </div>
       <div class="svc-card reveal">
         <span class="svc-num">V.</span>
         <h3>Event Decor</h3>
-        <p>Birthday and proposal decor, set up wherever you imagine it — car, room, or terrace.</p>
+        <p>Birthday and proposal decor, set up wherever you imagine it ‚Äî car, room, or terrace.</p>
       </div>
       <div class="svc-card reveal">
         <span class="svc-num">VI.</span>
@@ -566,7 +806,7 @@
     <div class="sec-head center reveal">
       <p class="eyebrow" style="justify-content:center;">Decoration</p>
       <h2>For birthdays. For proposals. Anywhere you point us.</h2>
-      <p>Balloons, fairy lights, florals, and props — set up before you even arrive.</p>
+      <p>Balloons, fairy lights, florals, and props ‚Äî set up before you even arrive.</p>
     </div>
     <div class="decor-grid">
       <div class="decor-card reveal">
@@ -574,7 +814,7 @@
         <div class="content">
           <span class="decor-tag">Setting I</span>
           <h3>Car Back Space</h3>
-          <p>Balloons, lights, and a banner in the boot — for the ride they'll remember.</p>
+          <p>Balloons, lights, and a banner in the boot ‚Äî for the ride they'll remember.</p>
         </div>
       </div>
       <div class="decor-card reveal">
@@ -582,7 +822,7 @@
         <div class="content">
           <span class="decor-tag">Setting II</span>
           <h3>Room</h3>
-          <p>Balloons, banners, and fairy-light walls — surprise-ready before the door opens.</p>
+          <p>Balloons, banners, and fairy-light walls ‚Äî surprise-ready before the door opens.</p>
         </div>
       </div>
       <div class="decor-card reveal">
@@ -590,13 +830,13 @@
         <div class="content">
           <span class="decor-tag">Setting III</span>
           <h3>Terrace</h3>
-          <p>An arch, lights, and sparklers against the night sky — for birthdays, proposals, or just because.</p>
+          <p>An arch, lights, and sparklers against the night sky ‚Äî for birthdays, proposals, or just because.</p>
         </div>
       </div>
     </div>
     <div class="decor-note reveal">
-      <span>Birthday decor</span><span class="sep">·</span>
-      <span>Proposal decor</span><span class="sep">·</span>
+      <span>Birthday decor</span><span class="sep">¬∑</span>
+      <span>Proposal decor</span><span class="sep">¬∑</span>
       <span>Any location you choose</span>
     </div>
   </div>
@@ -608,7 +848,7 @@
     <div class="sec-head center reveal">
       <p class="eyebrow" style="justify-content:center;">Gifting</p>
       <h2>Gift boxes &amp; bouquets, made to order.</h2>
-      <p>A finishing touch for any shoot or decor booking — or a gift on its own.</p>
+      <p>A finishing touch for any shoot or decor booking ‚Äî or a gift on its own.</p>
     </div>
     <div class="addon-grid">
       <div class="addon-card reveal">
@@ -616,8 +856,8 @@
         <div class="addon-body">
           <span class="eyebrow">Customised</span>
           <h3>Gift Box</h3>
-          <div class="addon-price">₹399 <span>starting</span></div>
-          <p>Photos, notes, sweets, and little things they love — packed exactly the way you want it.</p>
+          <div class="addon-price">‚Çπ399 <span>starting</span></div>
+          <p>Photos, notes, sweets, and little things they love ‚Äî packed exactly the way you want it.</p>
           <a class="btn btn-ghost" href="https://wa.me/918072613838?text=Hi%20Snap%20%26%20Story%2C%20I%27d%20like%20a%20customised%20gift%20box." target="_blank" rel="noopener">Customise yours</a>
         </div>
       </div>
@@ -626,8 +866,8 @@
         <div class="addon-body">
           <span class="eyebrow">Customised</span>
           <h3>Bouquet</h3>
-          <div class="addon-price">₹499 <span>starting</span></div>
-          <p>Roses or seasonal blooms, wrapped to match the occasion — birthdays, proposals, or just because.</p>
+          <div class="addon-price">‚Çπ499 <span>starting</span></div>
+          <p>Roses or seasonal blooms, wrapped to match the occasion ‚Äî birthdays, proposals, or just because.</p>
           <a class="btn btn-ghost" href="https://wa.me/918072613838?text=Hi%20Snap%20%26%20Story%2C%20I%27d%20like%20a%20customised%20bouquet." target="_blank" rel="noopener">Customise yours</a>
         </div>
       </div>
@@ -646,22 +886,22 @@
       <div class="proc-item reveal">
         <div class="proc-num">I</div>
         <h4>Tell us the moment</h4>
-        <p>Occasion, date, and place — birthday, proposal, delivery day, or just a shoot.</p>
+        <p>Occasion, date, and place ‚Äî birthday, proposal, delivery day, or just a shoot.</p>
       </div>
       <div class="proc-item reveal">
         <div class="proc-num">II</div>
         <h4>Pick your setup</h4>
-        <p>Shoot, decor, gift box, bouquet — or a combination of them all.</p>
+        <p>Shoot, decor, gift box, bouquet ‚Äî or a combination of them all.</p>
       </div>
       <div class="proc-item reveal">
         <div class="proc-num">III</div>
         <h4>We set the scene</h4>
-        <p>Lights, balloons, and props are up before you arrive — surprise stays intact.</p>
+        <p>Lights, balloons, and props are up before you arrive ‚Äî surprise stays intact.</p>
       </div>
       <div class="proc-item reveal">
         <div class="proc-num">IV</div>
         <h4>You get the story</h4>
-        <p>Edited photos and reels delivered within 24–48 hours, ready to post.</p>
+        <p>Edited photos and reels delivered within 24‚Äì48 hours, ready to post.</p>
       </div>
     </div>
   </div>
@@ -673,14 +913,14 @@
     <div class="sec-head center reveal">
       <p class="eyebrow" style="justify-content:center;">Our Projects</p>
       <h2>A look at the moments we've already created.</h2>
-      <p>A few of our completed setups — each one planned and installed by our team.</p>
+      <p>A few of our completed setups ‚Äî each one planned and installed by our team.</p>
     </div>
     <div class="gal-grid">
-      <div class="gal-tile reveal"><img src="images/birthday-arch.jpg" alt="Terrace birthday arch with sparklers"><span class="tag">Project · Rooftop Birthday Arch</span></div>
-      <div class="gal-tile reveal"><img src="images/car-birthday.jpg" alt="Car boot birthday decor"><span class="tag">Project · Car Boot Surprise</span></div>
-      <div class="gal-tile reveal"><img src="images/birthday-room.jpg" alt="Room birthday decor with cake"><span class="tag">Project · Room Reveal</span></div>
-      <div class="gal-tile reveal"><img src="images/gift-box.jpg" alt="Customised gift box"><span class="tag">Project · Customised Gift Box</span></div>
-      <div class="gal-tile reveal"><img src="images/bouquet.jpg" alt="Rose bouquet"><span class="tag">Project · Rose Bouquet</span></div>
+      <div class="gal-tile reveal"><div class="gal-inner"><img src="images/birthday-arch.jpg" alt="Terrace birthday arch with sparklers"><span class="tag">Project ¬∑ Rooftop Birthday Arch</span></div></div>
+      <div class="gal-tile reveal"><div class="gal-inner"><img src="images/car-birthday.jpg" alt="Car boot birthday decor"><span class="tag">Project ¬∑ Car Boot Surprise</span></div></div>
+      <div class="gal-tile reveal"><div class="gal-inner"><img src="images/birthday-room.jpg" alt="Room birthday decor with cake"><span class="tag">Project ¬∑ Room Reveal</span></div></div>
+      <div class="gal-tile reveal"><div class="gal-inner"><img src="images/gift-box.jpg" alt="Customised gift box"><span class="tag">Project ¬∑ Customised Gift Box</span></div></div>
+      <div class="gal-tile reveal"><div class="gal-inner"><img src="images/bouquet.jpg" alt="Rose bouquet"><span class="tag">Project ¬∑ Rose Bouquet</span></div></div>
     </div>
   </div>
 </section>
@@ -691,7 +931,7 @@
     <div class="sec-head center reveal">
       <p class="eyebrow" style="justify-content:center;">Packages</p>
       <h2>Simple pricing, custom moments.</h2>
-      <p>Every shoot is quoted exactly once we know your date and location — these are our starting packages.</p>
+      <p>Every shoot is quoted exactly once we know your date and location ‚Äî these are our starting packages.</p>
     </div>
 
     <div class="pkg-group">
@@ -705,10 +945,10 @@
       <div class="pkg-grid">
         <div class="pkg-card reveal">
           <h4>Essential</h4>
-          <div class="pkg-price">₹2,999</div>
+          <div class="pkg-price">‚Çπ2,999</div>
           <p class="pkg-desc">Photo &amp; video coverage of the celebration.</p>
           <ul class="pkg-list">
-            <li>1–2 hours of coverage</li>
+            <li>1‚Äì2 hours of coverage</li>
             <li>Candid + posed photos</li>
             <li>Edited digital gallery</li>
           </ul>
@@ -716,10 +956,10 @@
         </div>
         <div class="pkg-card feat reveal">
           <h4>Signature</h4>
-          <div class="pkg-price">₹4,999</div>
+          <div class="pkg-price">‚Çπ4,999</div>
           <p class="pkg-desc">Fuller coverage for a bigger celebration.</p>
           <ul class="pkg-list">
-            <li>2–3 hours of coverage</li>
+            <li>2‚Äì3 hours of coverage</li>
             <li>Photo + video + 1 edited reel</li>
             <li>Edited digital gallery</li>
           </ul>
@@ -727,7 +967,7 @@
         </div>
         <div class="pkg-card reveal">
           <h4>Keepsake</h4>
-          <div class="pkg-price">₹7,999</div>
+          <div class="pkg-price">‚Çπ7,999</div>
           <p class="pkg-desc">Our fullest birthday package, finished with a printed photo album.</p>
           <ul class="pkg-list">
             <li>3+ hours of coverage</li>
@@ -742,7 +982,7 @@
         <div class="album-addon-text">
           <span class="eyebrow">Optional add-on</span>
           <h4>Photo Album</h4>
-          <p>Add an album when you need it — available on top of any birthday package.</p>
+          <p>Add an album when you need it ‚Äî available on top of any birthday package.</p>
         </div>
         <a class="btn btn-ghost" href="https://wa.me/918072613838?text=Hi%20Snap%20%26%20Story%2C%20I%27d%20like%20to%20add%20a%20photo%20album%20to%20my%20birthday%20package." target="_blank" rel="noopener">Add album</a>
       </div>
@@ -759,7 +999,7 @@
       <div class="pkg-grid">
         <div class="pkg-card reveal">
           <h4>Intimate</h4>
-          <div class="pkg-price">₹3,999</div>
+          <div class="pkg-price">‚Çπ3,999</div>
           <p class="pkg-desc">A quiet, well-lit setup for a car or room proposal.</p>
           <ul class="pkg-list">
             <li>Decor at one chosen spot</li>
@@ -770,7 +1010,7 @@
         </div>
         <div class="pkg-card feat reveal">
           <h4>Classic</h4>
-          <div class="pkg-price">₹5,999</div>
+          <div class="pkg-price">‚Çπ5,999</div>
           <p class="pkg-desc">Fuller decor and coverage for a room or terrace proposal.</p>
           <ul class="pkg-list">
             <li>Decor with lights &amp; florals</li>
@@ -781,8 +1021,8 @@
         </div>
         <div class="pkg-card reveal">
           <h4>Grand</h4>
-          <div class="pkg-price">₹7,999</div>
-          <p class="pkg-desc">Our fullest proposal setup — decor, shoot, and a finished film.</p>
+          <div class="pkg-price">‚Çπ7,999</div>
+          <p class="pkg-desc">Our fullest proposal setup ‚Äî decor, shoot, and a finished film.</p>
           <ul class="pkg-list">
             <li>Full decor at your chosen setting</li>
             <li>Complete photo + video coverage</li>
@@ -793,7 +1033,7 @@
       </div>
     </div>
 
-    <p class="pkg-note reveal">All prices above are starting packages — gift boxes start at ₹399 and bouquets at ₹499, both fully customisable to what you'd like included. Final quotes depend on date, location, and additions.</p>
+    <p class="pkg-note reveal">All prices above are starting packages ‚Äî gift boxes start at ‚Çπ399 and bouquets at ‚Çπ499, both fully customisable to what you'd like included. Final quotes depend on date, location, and additions.</p>
   </div>
 </section>
 
@@ -803,7 +1043,7 @@
     <div class="sec-head center reveal">
       <p class="eyebrow" style="justify-content:center;">Kind words</p>
       <h2>Sample testimonials</h2>
-      <p>Placeholder quotes — replace with real client feedback once you have it.</p>
+      <p>Placeholder quotes ‚Äî replace with real client feedback once you have it.</p>
     </div>
     <div class="testi-grid">
       <div class="testi-card reveal">
@@ -811,7 +1051,7 @@
         <p class="testi-who">Sample client, Chennai</p>
       </div>
       <div class="testi-card reveal">
-        <p class="testi-quote">"Booked them for our bike delivery reel — done in an hour, posted the same night."</p>
+        <p class="testi-quote">"Booked them for our bike delivery reel ‚Äî done in an hour, posted the same night."</p>
         <p class="testi-who">Sample client, Instagram booking</p>
       </div>
       <div class="testi-card reveal">
@@ -844,7 +1084,7 @@
         </li>
         <li>
           <span class="lbl">Based in</span>
-          <span class="val">Sholinganallur, Chennai — travel across the city and nearby areas</span>
+          <span class="val">Sholinganallur, Chennai ‚Äî travel across the city and nearby areas</span>
         </li>
       </ul>
     </div>
@@ -889,7 +1129,7 @@
         <textarea id="fmsg" name="message" placeholder="Occasion, headcount, any special requests..."></textarea>
       </div>
       <button type="submit" class="btn btn-gold">Send enquiry</button>
-      <p class="form-hint">This form isn't wired to send yet — connect it to your email, WhatsApp API, or a form service like Formspree before launch.</p>
+      <p class="form-hint">This form isn't wired to send yet ‚Äî connect it to your email, WhatsApp API, or a form service like Formspree before launch.</p>
     </form>
   </div>
 </section>
@@ -929,7 +1169,7 @@
       <a href="#packages">Packages</a>
       <a href="#contact">Contact</a>
     </div>
-    <p class="foot-copy">© 2026 Snap &amp; Story · snapandstory.in</p>
+    <p class="foot-copy">¬© 2026 Snap &amp; Story ¬∑ snapandstory.in</p>
   </div>
 </footer>
 
@@ -945,10 +1185,112 @@
   drawerClose.addEventListener('click', () => { drawer.classList.remove('open'); burger.setAttribute('aria-expanded','false'); });
   drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('open')));
 
+  // staggered reveal: siblings in the same grid cascade in
+  document.querySelectorAll('.reveal').forEach(el => {
+    const sibs = [...el.parentElement.children].filter(c => c.classList.contains('reveal'));
+    const i = sibs.indexOf(el);
+    if (sibs.length > 1 && i > 0) el.style.setProperty('--d', (Math.min(i, 6) * 0.12) + 's');
+  });
   const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target;
+      el.classList.add('in'); io.unobserve(el);
+      setTimeout(() => el.style.setProperty('--d', '0s'), 1800); // keep hover snappy afterwards
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal, .process-list').forEach(el => io.observe(el));
+
+  // preloader ‚Üí hero entrance
+  const pre = document.getElementById('preloader');
+  let started = false;
+  const start = () => {
+    if (started) return; started = true;
+    pre.classList.add('done');
+    setTimeout(() => document.body.classList.add('loaded'), 350);
+    setTimeout(() => pre.remove(), 1400);
+  };
+  setTimeout(start, 1300); // short intro, never waits on slow images or fonts
+
+  // scroll progress + nav state
+  const bar = document.getElementById('scrollProgress');
+  const nav = document.querySelector('header.site-nav');
+  let ticking = false;
+  const onScroll = () => {
+    const h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')';
+    nav.classList.toggle('scrolled', scrollY > 30);
+    ticking = false;
+  };
+  addEventListener('scroll', () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
+  onScroll();
+
+  // floating gold bokeh + twinkling sparkles across the whole page
+  (() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const cv = document.getElementById('bgSparkles'), ctx = cv.getContext('2d');
+    const dpr = Math.min(devicePixelRatio || 1, 2);
+    let W, H, parts = [], mx = -999, my = -999, running = true;
+    const resize = () => {
+      W = innerWidth; H = innerHeight;
+      cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const n = Math.round(Math.min(70, (W * H) / 22000));
+      parts = Array.from({ length: n }, () => make(true));
+    };
+    const make = (anywhere) => {
+      const bokeh = Math.random() < 0.28;
+      return {
+        x: Math.random() * W, y: anywhere ? Math.random() * H : H + 20,
+        r: bokeh ? 6 + Math.random() * 16 : 0.8 + Math.random() * 1.8,
+        vy: -(0.12 + Math.random() * 0.35), vx: (Math.random() - .5) * 0.15,
+        a: bokeh ? 0.05 + Math.random() * 0.08 : 0.25 + Math.random() * 0.45,
+        tw: Math.random() * Math.PI * 2, ts: 0.01 + Math.random() * 0.03,
+        bokeh, star: !bokeh && Math.random() < 0.25
+      };
+    };
+    let lastY = scrollY;
+    const draw = () => {
+      if (!running) return;
+      ctx.clearRect(0, 0, W, H);
+      const dy = (scrollY - lastY) * 0.15; lastY = scrollY;
+      for (const p of parts) {
+        p.tw += p.ts; p.x += p.vx + Math.sin(p.tw * .5) * .15; p.y += p.vy - dy * (p.bokeh ? .6 : 1);
+        const ddx = p.x - mx, ddy = p.y - my, d2 = ddx * ddx + ddy * ddy;
+        if (d2 < 12000) { p.x += ddx * .02; p.y += ddy * .02; }   // drift away from cursor
+        if (p.y < -30) Object.assign(p, make(false));
+        if (p.y > H + 40) p.y = -20;
+        if (p.x < -30) p.x = W + 20; if (p.x > W + 30) p.x = -20;
+        const alpha = p.a * (0.55 + 0.45 * Math.sin(p.tw));
+        if (p.bokeh) {
+          const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r);
+          g.addColorStop(0, `rgba(214,178,104,${alpha})`); g.addColorStop(1, 'rgba(214,178,104,0)');
+          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fill();
+        } else {
+          ctx.fillStyle = `rgba(184,140,58,${alpha})`;
+          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 7); ctx.fill();
+          if (p.star) {
+            const l = p.r * 4 * (0.6 + 0.4 * Math.sin(p.tw));
+            ctx.strokeStyle = `rgba(201,161,90,${alpha * .8})`; ctx.lineWidth = .6;
+            ctx.beginPath(); ctx.moveTo(p.x - l, p.y); ctx.lineTo(p.x + l, p.y); ctx.moveTo(p.x, p.y - l); ctx.lineTo(p.x, p.y + l); ctx.stroke();
+          }
+        }
+      }
+      requestAnimationFrame(draw);
+    };
+    addEventListener('resize', resize);
+    addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; }, { passive: true });
+    document.addEventListener('visibilitychange', () => { running = !document.hidden; if (running) requestAnimationFrame(draw); });
+    resize(); requestAnimationFrame(draw);
+  })();
+
+  // gentle mouse parallax on the hero photo (desktop only)
+  const heroFloat = document.querySelector('.hero-float');
+  if (matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) {
+    document.querySelector('.hero').addEventListener('mousemove', (e) => {
+      const x = (e.clientX / innerWidth - .5) * 14, y = (e.clientY / innerHeight - .5) * 14;
+      heroFloat.style.translate = x + 'px ' + y + 'px';
+    });
+  }
 
   document.getElementById('bookForm').addEventListener('submit', function(e){
     e.preventDefault();
@@ -958,6 +1300,7 @@
     window.open('https://wa.me/918072613838?text=' + encodeURIComponent(msg), '_blank');
   });
 </script>
+
 <script type="module">
   // Import the functions you need from the SDKs you need
   import { initializeApp } from "https://www.gstatic.com/firebasejs/12.18.0/firebase-app.js";
@@ -1024,5 +1367,6 @@
     }
   });
 </script>
+
 </body>
 </html>
