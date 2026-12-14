@@ -675,6 +675,92 @@
     #bgSparkles{ display:none; }
     section.pad::before, .hero::after, .marquee{ animation: none !important; }
   }
+  /* =====================================================
+     SCROLL-DRIVEN VIDEO BACKGROUND
+     ===================================================== */
+  body{ background: #1A1410; }
+  .bg-video{ position: fixed; inset: 0; z-index: -1; overflow: hidden; background: #1A1410 url('images/bg-video-poster.jpg') center / cover no-repeat; }
+  .bg-video video{ position:absolute; inset:0; width:100%; height:100%; object-fit: cover; transform: scale(var(--vz, 1.06)); transform-origin: 50% 40%; will-change: transform; }
+  .bg-video-shade{ position:absolute; inset:0;
+    background: linear-gradient(180deg, rgba(26,20,16,.62) 0%, rgba(26,20,16,.38) 45%, rgba(26,20,16,.70) 100%); }
+
+  /* hero sits directly on the video */
+  .hero{ background: transparent; }
+  .hero::before{ background: radial-gradient(ellipse 900px 600px at 20% 50%, rgba(26,20,16,.55), transparent 70%); }
+  .hero::after{ opacity:.35; background-image: linear-gradient(rgba(255,255,255,.10) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.10) 1px, transparent 1px); }
+  .hero h1{ color: #FBF7EF; text-shadow: 0 2px 30px rgba(0,0,0,.35); }
+  .hero .lede{ color: rgba(251,247,239,.86); }
+  .hero .eyebrow{ color: var(--gold-soft); }
+  .hero .eyebrow::before{ background: var(--gold-soft); }
+  .hero .chip{ color: rgba(251,247,239,.85); border-color: rgba(251,247,239,.28); background: rgba(26,20,16,.25); backdrop-filter: blur(6px); }
+  .hero .chip:hover{ color: #fff; border-color: var(--gold-soft); background: rgba(201,161,90,.18); }
+  .hero .btn-gold{ background: var(--gold); border-color: var(--gold); color:#fff; }
+  .hero .btn-gold:hover{ background: #fff; border-color:#fff; color: var(--ink); }
+  .hero .btn-ghost{ color: #FBF7EF; border-color: rgba(251,247,239,.6); background: rgba(26,20,16,.2); backdrop-filter: blur(6px); }
+  .hero .btn-ghost:hover{ color: var(--gold-soft); border-color: var(--gold-soft); }
+  .scroll-cue{ color: rgba(251,247,239,.75); }
+  .hero .orb.a{ background: rgba(201,161,90,.18); }
+  .hero .orb.b{ background: rgba(123,59,62,.18); }
+
+  /* content sections: frosted glass so the moving video glows through */
+  section.pad{ background: rgba(251,247,239,.86); -webkit-backdrop-filter: blur(14px) saturate(1.1); backdrop-filter: blur(14px) saturate(1.1); }
+  section.pad.alt{ background: rgba(243,235,219,.88); }
+  footer{ background: rgba(243,235,219,.92); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+
+  /* a clear "window" onto the video between sections */
+  .video-window{ height: 62vh; min-height: 340px; display:flex; align-items:center; justify-content:center; text-align:center; position:relative; }
+  .video-window p{ font-family: var(--serif); font-style: italic; color: #FBF7EF; font-size: clamp(28px, 4.4vw, 58px); line-height:1.15; margin:0; padding: 0 24px; text-shadow: 0 2px 30px rgba(0,0,0,.45); }
+  .video-window p em{ font-style: italic; }
+  .video-window p.eyebrow{ font-family: var(--sans); font-style: normal; font-size: 12px; line-height: 1.4; text-shadow: none; margin: 0 0 18px; padding: 0; color: var(--gold-soft); justify-content:center; }
+  .video-window .eyebrow::before, .video-window .eyebrow::after{ background: var(--gold-soft); }
+  .video-window .eyebrow::after{ content:''; width:26px; height:1px; display:inline-block; }
+
+  @media (max-width: 560px){
+    .video-window{ height: 48vh; }
+  }
+  /* =====================================================
+     CLEAR VIDEO: sections see-through, light text on the video
+     ===================================================== */
+  .bg-video-shade{ background:
+      radial-gradient(ellipse 120% 90% at 50% 50%, rgba(20,15,12,.30), rgba(20,15,12,.62) 100%),
+      linear-gradient(180deg, rgba(20,15,12,.35), rgba(20,15,12,.25) 50%, rgba(20,15,12,.45)); }
+  section.pad, section.pad.alt{ background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; border-color: rgba(251,247,239,.12); }
+  section.pad::before{ opacity: .5; }
+  footer{ background: rgba(20,15,12,.55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-top-color: rgba(251,247,239,.15); }
+
+  /* text sitting directly on the video */
+  .sec-head h2, .pkg-subhead h3, .proc-item h4, .contact-info h2{ color: #FBF7EF; text-shadow: 0 2px 24px rgba(0,0,0,.45); }
+  .sec-head p, .proc-item p, .contact-info > p{ color: rgba(251,247,239,.85); text-shadow: 0 1px 14px rgba(0,0,0,.5); }
+  section.pad > .wrap > .sec-head .eyebrow, .contact-info > .eyebrow{ color: var(--gold-soft); }
+  section.pad > .wrap > .sec-head .eyebrow::before, section.pad > .wrap > .sec-head .eyebrow::after, .contact-info > .eyebrow::before{ background: var(--gold-soft); }
+  .decor-note, .pkg-subhead span{ color: rgba(251,247,239,.8); }
+  .decor-note .sep{ color: var(--gold-soft); }
+  .pkg-note{ color: rgba(251,247,239,.85); border-color: rgba(251,247,239,.3); background: rgba(20,15,12,.25); }
+  .pkg-subhead-title img{ border-color: rgba(251,247,239,.3); }
+  .proc-num{ background: rgba(20,15,12,.35); border-color: var(--gold-soft); color: var(--gold-soft); }
+  .process-list::before{ background: linear-gradient(90deg, transparent, rgba(201,161,90,.7), transparent); }
+
+  .sec-head h2, .pkg-subhead h3, .proc-item h4, .contact-info h2, .video-window p{ text-shadow: 0 1px 2px rgba(0,0,0,.55), 0 4px 28px rgba(0,0,0,.6); }
+  .sec-head p, .proc-item p, .contact-info > p, .decor-note, .pkg-subhead span, section.pad > .wrap > .sec-head .eyebrow, .contact-info > .eyebrow, .contact-list .val, .contact-list .lbl{ text-shadow: 0 1px 2px rgba(0,0,0,.6), 0 2px 16px rgba(0,0,0,.55); }
+
+  /* contact details on the video */
+  .contact-list li{ border-top-color: rgba(251,247,239,.15); }
+  .contact-list .lbl{ color: var(--gold-soft); }
+  .contact-list .val{ color: #FBF7EF; }
+  .contact-list .val a:hover{ color: var(--gold-soft); }
+  ul.contact-list[style]{ border-color: rgba(251,247,239,.25) !important; background: rgba(20,15,12,.3); }
+
+  /* footer text */
+  footer .logo{ color: #FBF7EF; }
+  footer .logo .amp{ color: var(--gold-soft); }
+  .foot-links a{ color: rgba(251,247,239,.8); }
+  .foot-links a:hover{ color: var(--gold-soft); }
+  .foot-copy{ color: rgba(251,247,239,.6); }
+
+  /* cards stay solid cream so their text stays easy to read */
+  .svc-grid{ background: rgba(251,247,239,.25); border-color: rgba(251,247,239,.25); }
+  .svc-card{ background: rgba(255,253,248,.94); }
+  .svc-card:hover{ background: #FFFDF8; }
 </style>
 </head>
 <body>
@@ -684,6 +770,10 @@
 </div>
 <div class="scroll-progress" id="scrollProgress"></div>
 <canvas id="bgSparkles" aria-hidden="true"></canvas>
+<div class="bg-video" aria-hidden="true">
+  <video id="bgVideo" src="images/bg-video.mp4" poster="images/bg-video-poster.jpg" muted playsinline preload="auto" disablepictureinpicture></video>
+  <div class="bg-video-shade"></div>
+</div>
 
 <!-- ===================== NAV ===================== -->
 <header class="site-nav">
@@ -906,6 +996,14 @@
     </div>
   </div>
 </section>
+
+<!-- ===================== VIDEO WINDOW ===================== -->
+<div class="video-window" aria-hidden="true">
+  <div class="reveal">
+    <p class="eyebrow">Every setup, start to story</p>
+    <p>Balloons up. Lights on.<br><em class="gold-text">Surprise ready.</em></p>
+  </div>
+</div>
 
 <!-- ===================== GALLERY ===================== -->
 <section class="pad" id="gallery">
@@ -1281,6 +1379,40 @@
     addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; }, { passive: true });
     document.addEventListener('visibilitychange', () => { running = !document.hidden; if (running) requestAnimationFrame(draw); });
     resize(); requestAnimationFrame(draw);
+  })();
+
+  // scroll-driven background video: scrolling moves the video forward / backward
+  (() => {
+    const v = document.getElementById('bgVideo');
+    if (!v) return;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let dur = 0, cur = 0, target = 0, seeking = false;
+    const progress = () => {
+      const h = document.documentElement.scrollHeight - innerHeight;
+      return h > 0 ? Math.min(1, Math.max(0, scrollY / h)) : 0;
+    };
+    v.addEventListener('loadedmetadata', () => { dur = v.duration || 0; });
+    v.addEventListener('seeked', () => { seeking = false; });
+    v.pause();
+    // iOS only paints seeked frames after one play() call
+    const unlock = () => { const pr = v.play(); if (pr && pr.then) pr.then(() => v.pause()).catch(() => {}); removeEventListener('touchstart', unlock); };
+    addEventListener('touchstart', unlock, { passive: true, once: true });
+    if (reduce) return;
+    const tick = () => {
+      const p = progress();
+      document.documentElement.style.setProperty('--vz', (1.06 + p * 0.14).toFixed(4));
+      if (dur) {
+        target = p * (dur - 0.05);
+        cur += (target - cur) * 0.14;               // smooth easing toward scroll position
+        if (!seeking && Math.abs(v.currentTime - cur) > 0.02) {
+          seeking = true;
+          if (typeof v.fastSeek === 'function' && Math.abs(v.currentTime - cur) > 1.5) v.fastSeek(cur); else v.currentTime = cur;
+          setTimeout(() => { seeking = false; }, 120); // never get stuck waiting on a seek
+        }
+      }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
   })();
 
   // gentle mouse parallax on the hero photo (desktop only)
